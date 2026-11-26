@@ -1,0 +1,33 @@
+# Testes automatizados a cada push (Sprint 4).
+# Job 1: Python 3.11 direto no runner (mesma versao da imagem Docker).
+# Job 2: constroi a imagem e roda os testes dentro do container.
+name: testes
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: pip install -r requirements-dev.txt
+      - name: Testes automatizados
+        run: python -m pytest -q
+      - name: Pipeline completo (offline)
+        run: python executar_pipeline.py --reset --offline
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testes dentro do container
+        run: docker compose run --rm testes
+      - name: Pipeline dentro do container
+        run: docker compose run --rm pipeline

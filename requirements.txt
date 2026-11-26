@@ -1,0 +1,13 @@
+# Continuidade das Sprints 1 e 2
+schedule==1.2.2            # agendador dos bots (modo contínuo), igual às sprints anteriores
+
+# Pilar 1 - Web Scraping
+requests>=2.31             # navegação HTTP (download das páginas)
+beautifulsoup4>=4.12       # parsing do HTML (tabelas e listas)
+
+# Pilar 2 - Modelo de anomalias (baseline + IsolationForest)
+numpy>=1.26
+scikit-learn>=1.4
+
+# Opcional: gerar o PDF do relatório a partir do Markdown (docs/gerar_pdf.py)
+markdown>=3.5

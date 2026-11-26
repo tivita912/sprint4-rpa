@@ -1,0 +1,21 @@
+{
+  "tag": "MOTOR-003",
+  "area_id": "VNT",
+  "nome": "Motor do Ventilador de Exaustão",
+  "tipo": "Motor de Indução Trifásico",
+  "confianca": 0.91,
+  "placa": {
+    "fabricante": "WEG",
+    "modelo": "W22 IR2",
+    "num_serie": "1051997330",
+    "potencia": "3 cv / 2,2 kW",
+    "tensao": "220/380 V",
+    "corrente": "8,8 A",
+    "rotacao": "1.740 rpm",
+    "frequencia": "60 Hz",
+    "fp": "0,80",
+    "rendimento": "85,5 %",
+    "isolamento": "Classe F",
+    "protecao": "IP55"
+  }
+}

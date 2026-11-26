@@ -1,0 +1,6 @@
+2026-11-26 12:13:34 - INFO - ===== [1/5] Web scraping =====
+2026-11-26 12:13:34 - INFO - ===== [2/5] Cadastro, baseline e treino do modelo =====
+2026-11-26 12:13:34 - INFO - ===== [3/5] Enriquecimento do contexto técnico =====
+2026-11-26 12:13:34 - INFO - ===== [4/5] Simulação de 60 rodadas =====
+2026-11-26 12:13:34 - INFO - ===== [5/5] Bot de ocorrências =====
+2026-11-26 12:13:37 - INFO - Pipeline concluído: 180 leituras processadas, 28 eventos, 6 mudanças de status. Abra /app/interface-web/index.html no navegador.

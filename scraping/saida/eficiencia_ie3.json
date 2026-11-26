@@ -1,0 +1,1270 @@
+{
+  "fonte_id": "eficiencia_ie3",
+  "fonte": "Rendimento mínimo IE3 por potência e polos (IEC 60034-30)",
+  "url": "https://en.wikipedia.org/wiki/Premium_efficiency",
+  "coletado_em": "2026-08-29T22:23:38",
+  "origem": "web",
+  "registros": 180,
+  "dados": [
+    {
+      "classe": "IE3",
+      "potencia_kw": 0.75,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 80.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 0.75,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 77.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 0.75,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 82.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 0.75,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 85.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 0.75,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 78.9
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 0.75,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 82.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.1,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 82.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.1,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 84.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.1,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 84.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.1,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 86.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.1,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 81.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.1,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 87.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.5,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 84.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.5,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 85.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.5,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 85.3
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.5,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 86.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.5,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 82.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 1.5,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 88.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 2.2,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 85.9
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 2.2,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 86.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 2.2,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 86.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 2.2,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 89.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 2.2,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 84.3
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 2.2,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 89.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 87.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 87.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 85.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.7,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.7,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 88.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.7,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.7,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 89.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.7,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 3.7,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 89.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 4.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 88.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 4.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 4.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 88.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 4.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 4.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 86.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 4.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 5.5,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 89.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 5.5,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 89.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 5.5,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 89.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 5.5,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 5.5,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 88.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 5.5,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 7.5,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 90.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 7.5,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 90.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 7.5,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 90.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 7.5,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 7.5,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 89.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 7.5,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 11.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 91.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 11.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 90.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 11.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 91.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 11.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 92.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 11.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 90.3
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 11.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 15.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 91.9
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 15.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 15.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 92.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 15.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 15.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 91.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 15.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 18.5,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 92.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 18.5,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 18.5,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 92.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 18.5,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 18.5,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 91.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 18.5,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 22.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 92.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 22.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 91.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 22.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 93.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 22.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 22.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 92.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 22.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 30.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 93.3
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 30.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 92.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 30.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 93.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 30.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 30.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 92.9
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 30.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 37.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 93.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 37.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 37.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 93.9
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 37.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 37.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 93.3
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 37.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 45.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 45.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 45.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 45.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 45.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 93.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 45.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 55.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.3
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 55.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 93.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 55.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 55.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 55.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 55.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.5
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 75.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.7
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 75.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 94.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 75.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 75.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 75.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 75.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 90.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 90.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 90.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 90.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 90.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 94.9
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 90.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 110.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 110.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 110.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 110.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 110.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.1
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 110.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 132.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 132.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 132.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 132.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 132.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 132.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 150.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 150.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.4
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 150.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 150.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 96.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 150.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 150.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 160.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 160.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 160.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 160.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 160.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.6
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 160.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 185.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 185.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 185.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 185.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 96.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 185.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 185.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 200.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 200.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 200.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 96.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 200.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 200.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 200.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": null
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 220.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 220.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 220.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 96.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 220.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 96.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 220.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 220.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 250.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 250.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 250.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 96.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 250.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 96.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 250.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 250.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 300.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 300.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 300.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 96.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 300.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 96.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 300.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 300.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 330.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 330.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 330.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 96.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 330.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 96.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 330.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 330.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 375.0,
+      "polos": 2,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 375.0,
+      "polos": 2,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 375.0,
+      "polos": 4,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 96.0
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 375.0,
+      "polos": 4,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 96.2
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 375.0,
+      "polos": 6,
+      "frequencia_hz": 50,
+      "rendimento_min_pct": 95.8
+    },
+    {
+      "classe": "IE3",
+      "potencia_kw": 375.0,
+      "polos": 6,
+      "frequencia_hz": 60,
+      "rendimento_min_pct": 95.8
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "fonte_id": "codigo_ip",
+  "fonte": "Grau de proteção IP (IEC 60529)",
+  "url": "https://en.wikipedia.org/wiki/IP_code",
+  "coletado_em": "2026-08-29T22:23:37",
+  "origem": "web",
+  "registros": 20,
+  "dados": [
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "X",
+      "tamanho_objeto": null,
+      "protecao": "Unknown",
+      "descricao": "X means no data is available to specify a protection rating about this criterion."
+    },
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "0",
+      "tamanho_objeto": null,
+      "protecao": "-",
+      "descricao": "No protection against contact and ingress of objects"
+    },
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "1",
+      "tamanho_objeto": null,
+      "protecao": "> 50 mm 2.0 in",
+      "descricao": "Any large surface of the body, such as the back of a hand, but no protection against deliberate contact with a body part"
+    },
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "2",
+      "tamanho_objeto": null,
+      "protecao": "> 12.5 mm 0.49 in",
+      "descricao": "Fingers or similar objects"
+    },
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "3",
+      "tamanho_objeto": null,
+      "protecao": "> 2.5 mm 0.098 in",
+      "descricao": "Tools, thick wires, etc."
+    },
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "4",
+      "tamanho_objeto": null,
+      "protecao": "> 1 mm 0.039 in",
+      "descricao": "Most wires, slender screws, large ants, etc."
+    },
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "5",
+      "tamanho_objeto": null,
+      "protecao": "Dust protected",
+      "descricao": "Ingress of dust is not entirely prevented, but it must not enter in sufficient quantity to interfere with the safe operation of the equipment."
+    },
+    {
+      "digito": 1,
+      "tipo": "solidos",
+      "nivel": "6",
+      "tamanho_objeto": null,
+      "protecao": "Dust-tight",
+      "descricao": "No ingress of dust; complete protection against contact (dust-tight). A vacuum must be applied. Test duration of up to 8 hours based on airflow."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "X",
+      "tamanho_objeto": null,
+      "protecao": "Unknown",
+      "descricao": "X means no data is available to specify a protection rating concerning these criteria."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "0",
+      "tamanho_objeto": null,
+      "protecao": "None",
+      "descricao": "No protection against ingress of water"
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "1",
+      "tamanho_objeto": null,
+      "protecao": "Dripping water",
+      "descricao": "Dripping water (vertically falling drops) shall have no unsafe effect on the specimen when mounted upright onto a turntable and rotated at 1 RPM."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "2",
+      "tamanho_objeto": null,
+      "protecao": "Dripping water when tilted at 15°",
+      "descricao": "Vertically dripping water shall have no harmful effect when the enclosure is tilted at an angle of 15° from its normal position. A total of four positions are tested within two axes."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "3",
+      "tamanho_objeto": null,
+      "protecao": "Spraying water",
+      "descricao": "Water falling as a spray at any angle up to 60° from the vertical shall have no harmful effect, utilizing either: a) an oscillating fixture, or b) a spray nozzle with a counterbalanced shield. Test a) is conducted for 5 minutes, then repeated with the specimen rotated horizontally by 90° for the second 5-minute test. Test b) is conducted (with a shield in place) for 5 minutes minimum."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "4",
+      "tamanho_objeto": null,
+      "protecao": "Splashing of water",
+      "descricao": "Water splashing against the enclosure from any direction shall have no harmful effect, utilizing either: a) an oscillating fixture, or b) A spray nozzle with no shield. Test a) is conducted for 10 minutes. b) is conducted (without shield) for 5 minutes minimum."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "5",
+      "tamanho_objeto": null,
+      "protecao": "Water jets",
+      "descricao": "Water projected by a nozzle ( 6.3 mm (0.25 in) ) against enclosure from any direction shall have no harmful effects."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "6",
+      "tamanho_objeto": null,
+      "protecao": "Powerful water jets",
+      "descricao": "Water projected in powerful jets ( 12.5 mm (0.49 in) nozzle) against the enclosure from any direction shall have no harmful effects."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "6K",
+      "tamanho_objeto": null,
+      "protecao": "Powerful water jets with increased pressure",
+      "descricao": "Water projected in powerful jets ( 6.3 mm (0.25 in) nozzle) against the enclosure from any direction, under elevated pressure, shall have no harmful effects. Found in DIN 40050, and not IEC 60529."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "7",
+      "tamanho_objeto": null,
+      "protecao": "Immersion, up to 1 meter (3 ft 3 in) depth",
+      "descricao": "Ingress of water in harmful quantity shall not be possible when the enclosure is immersed in water under defined conditions of pressure and time (up to 1 meter (3 ft 3 in) of submersion)."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "8",
+      "tamanho_objeto": null,
+      "protecao": "Immersion, 1 meter (3 ft 3 in) or more depth",
+      "descricao": "The equipment is suitable for continuous immersion in water under conditions which the manufacturer shall specify. However, with certain types of equipment, it can mean that water can enter but only so that it produces no harmful effects. The test depth and duration are expected to be greater than the requirements for IPx7, and other environmental effects may be added, such as temperature cycling before immersion."
+    },
+    {
+      "digito": 2,
+      "tipo": "liquidos",
+      "nivel": "9",
+      "tamanho_objeto": null,
+      "protecao": "Powerful high-temperature water jets",
+      "descricao": "Protected against close-range high-pressure, high-temperature spray downs. Smaller specimens rotate slowly on a turntable from 4 specific angles. Larger specimens are mounted in the intended position when used, no turntable required, and are tested freehand for at least 3 minutes at a distance of 0.15-0.2 meters (5.9 in - 7.9 in) . The specific requirements for the test nozzle are shown in figures 7, 8, & 9 of IEC (or EN) 60529. This test is identified as IPx9 in IEC 60529."
+    }
+  ]
+}

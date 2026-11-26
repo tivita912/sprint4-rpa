@@ -1,0 +1,17 @@
+zona,classe,vib_min_mms,vib_max_mms,condicao
+A,I,0.0,0.71,New machine baseline
+A,II,0.0,1.12,New machine baseline
+A,III,0.0,1.8,New machine baseline
+A,IV,0.0,2.8,New machine baseline
+B,I,0.71,1.8,Acceptable long-term
+B,II,1.12,2.8,Acceptable long-term
+B,III,1.8,4.5,Acceptable long-term
+B,IV,2.8,7.1,Acceptable long-term
+C,I,1.8,4.5,Investigate / short-term
+C,II,2.8,7.1,Investigate / short-term
+C,III,4.5,11.2,Investigate / short-term
+C,IV,7.1,18.0,Investigate / short-term
+D,I,4.5,,Damage occurring
+D,II,7.1,,Damage occurring
+D,III,11.2,,Damage occurring
+D,IV,18.0,,Damage occurring

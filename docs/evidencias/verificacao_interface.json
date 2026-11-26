@@ -1,0 +1,17 @@
+{
+  "cards_sem_filtro": 3,
+  "cor_vibracao_motor_002": "var(--critico)",
+  "cards_filtrados": 1,
+  "motores_apagados_na_planta": 2,
+  "tags_na_tabela_de_eventos": [
+    "MOTOR-002"
+  ],
+  "cards_filtrados_apos_recarga": 1,
+  "clique_na_planta": [
+    "MOTOR-001",
+    1
+  ],
+  "tag_inexistente": "Nenhum ativo encontrado para a TAG \"XYZ\"",
+  "erros_javascript": [],
+  "aprovado": true
+}

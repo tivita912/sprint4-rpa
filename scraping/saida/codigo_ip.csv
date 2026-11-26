@@ -1,0 +1,21 @@
+digito,tipo,nivel,tamanho_objeto,protecao,descricao
+1,solidos,X,,Unknown,X means no data is available to specify a protection rating about this criterion.
+1,solidos,0,,-,No protection against contact and ingress of objects
+1,solidos,1,,> 50 mm 2.0 in,"Any large surface of the body, such as the back of a hand, but no protection against deliberate contact with a body part"
+1,solidos,2,,> 12.5 mm 0.49 in,Fingers or similar objects
+1,solidos,3,,> 2.5 mm 0.098 in,"Tools, thick wires, etc."
+1,solidos,4,,> 1 mm 0.039 in,"Most wires, slender screws, large ants, etc."
+1,solidos,5,,Dust protected,"Ingress of dust is not entirely prevented, but it must not enter in sufficient quantity to interfere with the safe operation of the equipment."
+1,solidos,6,,Dust-tight,No ingress of dust; complete protection against contact (dust-tight). A vacuum must be applied. Test duration of up to 8 hours based on airflow.
+2,liquidos,X,,Unknown,X means no data is available to specify a protection rating concerning these criteria.
+2,liquidos,0,,None,No protection against ingress of water
+2,liquidos,1,,Dripping water,Dripping water (vertically falling drops) shall have no unsafe effect on the specimen when mounted upright onto a turntable and rotated at 1 RPM.
+2,liquidos,2,,Dripping water when tilted at 15°,Vertically dripping water shall have no harmful effect when the enclosure is tilted at an angle of 15° from its normal position. A total of four positions are tested within two axes.
+2,liquidos,3,,Spraying water,"Water falling as a spray at any angle up to 60° from the vertical shall have no harmful effect, utilizing either: a) an oscillating fixture, or b) a spray nozzle with a counterbalanced shield. Test a) is conducted for 5 minutes, then repeated with the specimen rotated horizontally by 90° for the second 5-minute test. Test b) is conducted (with a shield in place) for 5 minutes minimum."
+2,liquidos,4,,Splashing of water,"Water splashing against the enclosure from any direction shall have no harmful effect, utilizing either: a) an oscillating fixture, or b) A spray nozzle with no shield. Test a) is conducted for 10 minutes. b) is conducted (without shield) for 5 minutes minimum."
+2,liquidos,5,,Water jets,Water projected by a nozzle ( 6.3 mm (0.25 in) ) against enclosure from any direction shall have no harmful effects.
+2,liquidos,6,,Powerful water jets,Water projected in powerful jets ( 12.5 mm (0.49 in) nozzle) against the enclosure from any direction shall have no harmful effects.
+2,liquidos,6K,,Powerful water jets with increased pressure,"Water projected in powerful jets ( 6.3 mm (0.25 in) nozzle) against the enclosure from any direction, under elevated pressure, shall have no harmful effects. Found in DIN 40050, and not IEC 60529."
+2,liquidos,7,,"Immersion, up to 1 meter (3 ft 3 in) depth",Ingress of water in harmful quantity shall not be possible when the enclosure is immersed in water under defined conditions of pressure and time (up to 1 meter (3 ft 3 in) of submersion).
+2,liquidos,8,,"Immersion, 1 meter (3 ft 3 in) or more depth","The equipment is suitable for continuous immersion in water under conditions which the manufacturer shall specify. However, with certain types of equipment, it can mean that water can enter but only so that it produces no harmful effects. The test depth and duration are expected to be greater than the requirements for IPx7, and other environmental effects may be added, such as temperature cycling before immersion."
+2,liquidos,9,,Powerful high-temperature water jets,"Protected against close-range high-pressure, high-temperature spray downs. Smaller specimens rotate slowly on a turntable from 4 specific angles. Larger specimens are mounted in the intended position when used, no turntable required, and are tested freehand for at least 3 minutes at a distance of 0.15-0.2 meters (5.9 in - 7.9 in) . The specific requirements for the test nozzle are shown in figures 7, 8, & 9 of IEC (or EN) 60529. This test is identified as IPx9 in IEC 60529."

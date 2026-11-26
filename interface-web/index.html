@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Twin Forzy | Versão final (Sprint 4)</title>
+<style>
+  :root{
+    --bg:#0f1419; --panel:#161d26; --panel2:#1c2530; --line:#26313d; --txt:#e6edf3; --muted:#8b98a5;
+    --normal:#2ecc71; --alerta:#f5b301; --critico:#ff4d4f; --info:#4ea1ff;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.45 system-ui,Segoe UI,Roboto,sans-serif}
+  header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line);background:var(--panel);position:sticky;top:0;z-index:5}
+  header h1{font-size:18px;margin:0;letter-spacing:.2px}
+  header h1 small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+  .pills{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+  .pill{padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel2);font-size:12px}
+  .pill b{font-family:var(--mono)}
+  .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+  .st-NORMAL{color:var(--normal)} .st-ALERTA{color:var(--alerta)} .st-CRITICO{color:var(--critico)}
+  .bg-NORMAL{background:var(--normal)} .bg-ALERTA{background:var(--alerta)} .bg-CRITICO{background:var(--critico)} .bg-INFO{background:var(--info)}
+  main{padding:20px 24px;display:grid;gap:20px;max-width:1500px;margin:0 auto}
+  section h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;position:relative;overflow:hidden}
+  .card.st-border-ALERTA{border-color:rgba(245,179,1,.6)} .card.st-border-CRITICO{border-color:rgba(255,77,79,.7);box-shadow:0 0 0 1px rgba(255,77,79,.25), 0 0 24px rgba(255,77,79,.12)}
+  .card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .card-head h3{margin:0;font-size:16px;font-family:var(--mono)}
+  .card-head .sub{color:var(--muted);font-size:12px}
+  .badge{padding:5px 10px;border-radius:8px;font-weight:600;font-size:12px;color:#0f1419;white-space:nowrap}
+  .badge.CRITICO{animation:pulse 1.2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.55}}
+  .motivo{margin:8px 0 0;font-size:12px;color:var(--muted)}
+  .sensores{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0 6px}
+  .sensor{background:var(--panel2);border-radius:8px;padding:8px}
+  .sensor .k{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+  .sensor .v{font-family:var(--mono);font-size:15px;margin:2px 0;white-space:nowrap}
+  .sensor .v small{font-size:10px;color:var(--muted)}
+  .sensor .lim{font-size:10px;color:var(--muted)}
+  .bar{height:4px;border-radius:2px;background:#0c1116;margin-top:6px;overflow:hidden}
+  .bar i{display:block;height:100%}
+  .spark{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+  .spark div{background:var(--panel2);border-radius:8px;padding:6px 8px}
+  .spark .k{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+  svg.sp{width:100%;height:46px;display:block}
+  .ctx{margin-top:12px;font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 12px}
+  .ctx span b{color:var(--txt);font-weight:500}
+  .sug{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+  .sug h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+  .sug ol{margin:0;padding-left:18px;font-size:12.5px}
+  .sug li{margin:3px 0}
+  .sug .ref{font-size:11px;color:var(--muted);margin-top:6px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+  th{color:var(--muted);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+  td.mono{font-family:var(--mono);white-space:nowrap}
+  .sev{display:inline-block;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:600;color:#0f1419}
+  .tbl{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px 10px}
+  .planta{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px}
+  svg.mapa{width:100%;height:auto;display:block}
+  .mapa text{font-family:var(--mono);fill:var(--txt)}
+  .mapa .area{fill:var(--panel2);stroke:var(--line)}
+  .mapa .area-nome{fill:var(--muted);font-size:11px;letter-spacing:.1em}
+  .mapa .motor.CRITICO{animation:pulse 1.2s infinite}
+  footer{color:var(--muted);font-size:11px;padding:10px 24px 30px;text-align:center}
+  .empty{color:var(--muted);padding:20px;text-align:center}
+  a{color:var(--info);text-decoration:none}
+  .toggle{cursor:pointer;user-select:none}
+  .busca{background:var(--panel2);border:1px solid var(--line);border-radius:999px;color:var(--txt);padding:5px 12px;font:12px var(--mono);width:230px}
+  .busca:focus{outline:none;border-color:var(--info)}
+  .mapa .motor{cursor:pointer}
+  .mapa .motor.apagado{opacity:.22;animation:none}
+</style>
+</head>
+<body>
+<header>
+  <h1>Digital Twin Forzy - Inteligência Operacional<small id="sub">RPA | aguardando dados.js...</small></h1>
+  <input id="busca" class="busca" type="search" placeholder="Buscar por TAG (ex.: MOTOR-001)" autocomplete="off" aria-label="Buscar ativo por TAG">
+  <div class="pills" id="pills"></div>
+  <span class="pill toggle" id="auto" title="Recarrega dados.js a cada 5 s">auto: <b>ligado</b></span>
+</header>
+<main>
+  <section>
+    <h2>Planta esquemática - estado de saúde por ativo</h2>
+    <div class="planta"><svg class="mapa" id="mapa" viewBox="0 0 1000 300"></svg></div>
+  </section>
+  <section>
+    <h2>Ativos - status, leituras, contexto técnico e apoio à decisão</h2>
+    <div class="grid" id="cards"></div>
+  </section>
+  <section>
+    <h2>Log histórico de eventos (tabela <code>eventos</code>)</h2>
+    <div class="tbl"><table id="eventos"></table></div>
+  </section>
+  <section>
+    <h2>Histórico de status (tabela <code>status_historico</code>)</h2>
+    <div class="tbl"><table id="status"></table></div>
+  </section>
+  <section>
+    <h2>Fontes externas navegadas pelo robô de scraping</h2>
+    <div class="tbl"><table id="scraping"></table></div>
+  </section>
+</main>
+<footer>Interface lê <code>interface-web/dados.js</code>, gerado por <code>rpa/exportar_estado.py</code> ao fim de cada ciclo do bot <code>rpa/rpa_ocorrencias.py</code>. Nenhuma atualização manual.</footer>
+
+<script>
+(function () {
+  const $ = (s) => document.querySelector(s);
+  const fmt = (v, d = 1) => (v == null || isNaN(v)) ? "-" : Number(v).toFixed(d);
+  const hora = (ts) => ts ? String(ts).replace("T", " ").slice(0, 19) : "-";
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const COR = { NORMAL: "var(--normal)", ALERTA: "var(--alerta)", CRITICO: "var(--critico)", INFO: "var(--info)" };
+  let auto = true, timer = null;
+  // busca por TAG (requisito da Sprint 2): filtra planta, cards e tabelas; vale também entre as recargas
+  let filtro = "";
+  const casa = (tag, nome) => !filtro || String(tag || "").toUpperCase().includes(filtro) || String(nome || "").toUpperCase().includes(filtro);
+
+  // ---- limites por grandeza (mesmos parâmetros de rpa/motor_regras.py) ----
+  function limites(a) {
+    const c = a.contexto || {}, p = a.placa || {};
+    const tLim = Number(c.temp_limite_classe_c || 155);
+    const vB = Number(c.vib_zona_b_max || 1.8), vC = Number(c.vib_zona_c_max || 4.5);
+    const In = Number(p.corrente_nom || 0), Vn = Number(p.tensao_nominal || 0), Nn = Number(p.rotacao_nom || 0);
+    return {
+      temperatura: { alerta: tLim * 0.60, critico: tLim * 0.72, max: tLim, txt: `classe ${c.isolamento_letra || "?"} | ${tLim} °C` },
+      vibracao:    { alerta: vB, critico: vC, max: vC * 1.4, txt: `ISO 10816 cl. ${c.iso10816_classe || "?"} | B<=${vB} C<=${vC}` },
+      corrente:    { alerta: In * 1.10, critico: In * 1.25, max: In * 1.4, txt: `In ${In} A | 110 % / 125 %` },
+      tensao:      { alerta: Vn * 0.05, critico: Vn * 0.10, nominal: Vn, txt: `Vn ${Vn} V | ±5 % / ±10 %` },
+      rotacao:     { alerta: Nn * 0.03, critico: Nn * 0.06, nominal: Nn, txt: `${Nn} rpm | queda 3 % / 6 %` },
+    };
+  }
+  function nivel(g, v, L) {
+    if (v == null) return "NORMAL";
+    if (g === "tensao" || g === "rotacao") {
+      const d = g === "tensao" ? Math.abs(v - L.nominal) : (L.nominal - v);
+      return d >= L.critico ? "CRITICO" : d >= L.alerta ? "ALERTA" : "NORMAL";
+    }
+    return v >= L.critico ? "CRITICO" : v >= L.alerta ? "ALERTA" : "NORMAL";
+  }
+  function barra(g, v, L) {
+    let pct;
+    if (g === "tensao") pct = Math.abs(v - L.nominal) / (L.critico * 1.3);
+    else if (g === "rotacao") pct = Math.max(0, L.nominal - v) / (L.critico * 1.3);
+    else pct = v / L.max;
+    return Math.max(2, Math.min(100, pct * 100));
+  }
+
+  function sparkline(leituras, g, L) {
+    const pts = leituras.filter(l => l.valido === 1 && l[g] != null).map(l => Number(l[g]));
+    if (pts.length < 2) return '<svg class="sp"></svg>';
+    let lo = Math.min(...pts), hi = Math.max(...pts);
+    if (g !== "tensao" && g !== "rotacao") { lo = Math.min(lo, L.alerta * 0.8); hi = Math.max(hi, L.critico * 1.05); }
+    if (hi - lo < 1e-6) hi = lo + 1;
+    const W = 200, H = 46, y = v => H - 4 - (v - lo) / (hi - lo) * (H - 8);
+    const path = pts.map((v, i) => `${(i / (pts.length - 1)) * W},${y(v)}`).join(" ");
+    const linha = (val, cor) => (val >= lo && val <= hi) ? `<line x1="0" x2="${W}" y1="${y(val)}" y2="${y(val)}" stroke="${cor}" stroke-dasharray="3 3" stroke-width="1" opacity=".8"/>` : "";
+    let refs = "";
+    if (g === "tensao" || g === "rotacao") { /* sem linhas: limites são relativos ao nominal */ }
+    else refs = linha(L.alerta, "var(--alerta)") + linha(L.critico, "var(--critico)");
+    const ultimo = pts[pts.length - 1];
+    return `<svg class="sp" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${refs}
+      <polyline points="${path}" fill="none" stroke="${COR[nivel(g, ultimo, L)]}" stroke-width="1.6"/></svg>`;
+  }
+
+  // ---------------------------------------------------------------- render
+  function renderPills(D) {
+    const r = D.resumo || {}, s = r.porStatus || {}, e = r.eventosPorSeveridade || {};
+    $("#pills").innerHTML = `
+      <span class="pill"><span class="dot bg-NORMAL"></span>Normal <b>${s.NORMAL ?? 0}</b></span>
+      <span class="pill"><span class="dot bg-ALERTA"></span>Alerta <b>${s.ALERTA ?? 0}</b></span>
+      <span class="pill"><span class="dot bg-CRITICO"></span>Crítico <b>${s.CRITICO ?? 0}</b></span>
+      <span class="pill">Eventos <b>${(e.ALERTA ?? 0) + (e.CRITICO ?? 0) + (e.INFO ?? 0)}</b> | medições <b>${r.totalMedicoes ?? 0}</b></span>`;
+    $("#sub").textContent = `${D.planta?.nome || "Planta"} | atualizado ${hora(D.geradoEm)}`;
+  }
+
+  function renderMapa(D) {
+    const areas = D.areas || [], W = 1000, H = 300, pad = 16, w = (W - pad * (areas.length + 1)) / Math.max(areas.length, 1);
+    let out = "";
+    areas.forEach((ar, i) => {
+      const x = pad + i * (w + pad);
+      out += `<rect class="area" x="${x}" y="${pad}" width="${w}" height="${H - pad * 2}" rx="10"/>
+              <text class="area-nome" x="${x + 14}" y="${pad + 24}">${esc(ar.nome.toUpperCase())} | ${esc(ar.sigla)}</text>`;
+      const motores = (D.ativos || []).filter(a => a.areaId === ar.id);
+      motores.forEach((a, j) => {
+        const cx = x + w / 2, cy = pad + 70 + j * 90;
+        out += `<g class="motor ${a.status}${casa(a.tag, a.nome) ? "" : " apagado"}" data-tag="${esc(a.tag)}">
+          <circle cx="${cx}" cy="${cy}" r="30" fill="${COR[a.status]}" opacity=".18"/>
+          <circle cx="${cx}" cy="${cy}" r="18" fill="${COR[a.status]}"/>
+          <text x="${cx}" y="${cy + 46}" text-anchor="middle" font-size="13">${esc(a.tag)}</text>
+          <text x="${cx}" y="${cy + 64}" text-anchor="middle" font-size="11" fill="${COR[a.status]}">${esc(a.statusRotulo)}</text></g>`;
+      });
+    });
+    $("#mapa").innerHTML = out;
+  }
+
+  function renderCards(D) {
+    const G = ["tensao", "corrente", "temperatura", "rotacao", "vibracao"];
+    const UN = { tensao: "V", corrente: "A", temperatura: "°C", rotacao: "rpm", vibracao: "mm/s" };
+    const lista = (D.ativos || []).filter(a => casa(a.tag, a.nome));
+    if ((D.ativos || []).length && !lista.length) { $("#cards").innerHTML = `<div class="empty">Nenhum ativo encontrado para a TAG "${esc(filtro)}"</div>`; return; }
+    $("#cards").innerHTML = lista.map(a => {
+      const L = limites(a), u = a.ultima || {}, c = a.contexto || {}, p = a.placa || {};
+      const sensores = G.map(g => {
+        // Sprint 4: antes passava o objeto L inteiro (e nao L[g]); o nivel saia sempre NORMAL e o card ficava verde
+        const v = u[g], n = u.valido === 0 ? "INFO" : nivel(g, v, L[g]);
+        return `<div class="sensor"><div class="k">${g}</div>
+          <div class="v" style="color:${COR[n]}">${g === "rotacao" ? fmt(v, 0) : fmt(v, g === "vibracao" ? 2 : 1)} <small>${UN[g]}</small></div>
+          <div class="lim">${esc(L[g].txt)}</div>
+          <div class="bar"><i style="width:${v == null ? 0 : barra(g, v, L[g])}%;background:${COR[n]}"></i></div></div>`;
+      }).join("");
+      const sparks = ["temperatura", "vibracao", "corrente"].map(g =>
+        `<div><div class="k">${g} | últimas ${a.leituras.length}</div>${sparkline(a.leituras, g, L[g])}</div>`).join("");
+      const sug = a.sugestoes && a.sugestoes.length ? `<div class="sug">
+          <h4 class="st-${a.status}">Ações iniciais de manutenção sugeridas</h4>
+          <ol>${a.sugestoes.map(s => `<li>${esc(s)}</li>`).join("")}</ol>
+          ${a.eventoReferencia ? `<div class="ref">Base: evento #${a.eventoReferencia.id} (${esc(a.eventoReferencia.severidade)} | ${esc(a.eventoReferencia.tipo)}) em ${hora(a.eventoReferencia.ts)}</div>` : ""}
+        </div>` : "";
+      return `<article class="card st-border-${a.status}">
+        <div class="card-head">
+          <div><h3>${esc(a.tag)}</h3><div class="sub">${esc(a.nome || "")} | ${esc(a.areaId || "")}</div></div>
+          <span class="badge bg-${a.status} ${a.status}">${esc(a.statusRotulo)}</span>
+        </div>
+        <p class="motivo">${a.statusMotivo ? esc(a.statusMotivo) : "sem ocorrências"}${a.statusAtualizadoEm ? ` | desde ${hora(a.statusAtualizadoEm)}` : ""}</p>
+        <div class="sensores">${sensores}</div>
+        <div class="spark">${sparks}</div>
+        <div class="ctx">
+          <span>Placa <b>${esc(p.fabricante || "")} ${esc(p.modelo || "")}</b></span>
+          <span>${fmt(p.potencia_cv, 0)} cv / ${fmt(p.potencia_kw, 1)} kW | ${c.polos || "?"} polos</span>
+          <span>Isolamento <b>${esc(p.isolamento || "?")}</b> -> limite <b>${fmt(c.temp_limite_classe_c, 0)} °C</b></span>
+          <span>${esc(p.grau_protecao || "IP?")}: ${esc((c.ip_solidos || "").split(" - ")[0])} / ${esc((c.ip_liquidos || "").split(" - ")[0])}</span>
+          <span>Rendimento placa <b>${fmt(c.rendimento_placa_pct, 1)} %</b> vs IE3 mín <b>${fmt(c.ie3_rendimento_min_pct, 1)} %</b> (${c.atende_ie3 === "sim" ? "atende" : "abaixo de IE3"})</span>
+          <span>Última leitura ${hora(u.ts)}${u.valido === 0 ? ` | <span class="st-ALERTA">leitura inválida: ${esc(u.observacao)}</span>` : ""}</span>
+        </div>
+        ${sug}
+      </article>`;
+    }).join("") || '<div class="empty">Nenhum ativo - execute rpa/seed_base.py</div>';
+  }
+
+  function renderEventos(D) {
+    const rows = (D.eventos || []).filter(e => casa(e.tag)).map(e => `<tr>
+      <td class="mono">${hora(e.ts)}</td><td class="mono">${esc(e.tag)}</td>
+      <td><span class="sev bg-${e.severidade}">${esc(e.severidade)}</span></td>
+      <td class="mono">${esc(e.origem)} | ${esc(e.regra_id || "")}</td><td class="mono">${esc(e.tipo)}</td>
+      <td>${esc(e.mensagem)}</td><td style="color:var(--muted)">${esc(e.referencia || "")}</td>
+      <td class="mono st-${e.status_resultante}">${esc(e.status_resultante || "")}</td></tr>`).join("");
+    $("#eventos").innerHTML = `<thead><tr><th>Quando</th><th>Ativo</th><th>Sev.</th><th>Origem</th><th>Tipo</th><th>Mensagem</th><th>Referência</th><th>Status</th></tr></thead>
+      <tbody>${rows || '<tr><td colspan="8" class="empty">Nenhum evento registrado ainda</td></tr>'}</tbody>`;
+  }
+
+  function renderStatus(D) {
+    const rows = (D.statusHistorico || []).filter(h => casa(h.tag)).map(h => `<tr>
+      <td class="mono">${hora(h.ts)}</td><td class="mono">${esc(h.tag)}</td>
+      <td class="mono"><span class="st-${h.status_anterior}">${esc(h.status_anterior)}</span> -> <span class="st-${h.status_novo}">${esc(h.status_novo)}</span></td>
+      <td>${esc(h.motivo)}</td></tr>`).join("");
+    $("#status").innerHTML = `<thead><tr><th>Quando</th><th>Ativo</th><th>Transição</th><th>Motivo</th></tr></thead>
+      <tbody>${rows || '<tr><td colspan="4" class="empty">Nenhuma mudança de status ainda</td></tr>'}</tbody>`;
+  }
+
+  function renderScraping(D) {
+    const rows = (D.scraping || []).map(s => `<tr>
+      <td class="mono">${esc(s.fonte_id)}</td><td>${esc(s.fonte)}</td>
+      <td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a></td>
+      <td class="mono">${esc(s.origem || "")}</td><td class="mono ${s.status === "ok" ? "st-NORMAL" : "st-CRITICO"}">${esc(s.status)}</td>
+      <td class="mono">${s.registros}</td><td class="mono">${hora(s.ts)}</td></tr>`).join("");
+    $("#scraping").innerHTML = `<thead><tr><th>Id</th><th>Fonte</th><th>URL</th><th>Origem</th><th>Status</th><th>Registros</th><th>Coletado em</th></tr></thead>
+      <tbody>${rows || '<tr><td colspan="7" class="empty">Nenhuma coleta - execute scraping/scraper.py</td></tr>'}</tbody>`;
+  }
+
+  function render() {
+    const D = window.DADOS;
+    if (!D) { $("#sub").textContent = "dados.js não encontrado - execute rpa/exportar_estado.py"; return; }
+    renderPills(D); renderMapa(D); renderCards(D); renderEventos(D); renderStatus(D); renderScraping(D);
+  }
+
+  // ---------------------------------------------------------------- recarga automática (funciona em file://)
+  function recarregar() {
+    const antigo = document.getElementById("dados-js");
+    if (antigo) antigo.remove();
+    const s = document.createElement("script");
+    s.id = "dados-js"; s.src = "dados.js?t=" + Date.now();
+    s.onload = render;
+    s.onerror = () => { $("#sub").textContent = "dados.js não encontrado - execute rpa/exportar_estado.py"; };
+    document.body.appendChild(s);
+  }
+  $("#busca").addEventListener("input", (ev) => { filtro = ev.target.value.trim().toUpperCase(); render(); });
+  // clicar no motor da planta seleciona a TAG (navegação planta -> ativo); clicar de novo limpa
+  $("#mapa").addEventListener("click", (ev) => {
+    const g = ev.target.closest("g.motor"); if (!g) return;
+    const tag = g.dataset.tag; filtro = (filtro === tag) ? "" : tag; $("#busca").value = filtro; render();
+  });
+  $("#auto").addEventListener("click", () => {
+    auto = !auto; $("#auto").innerHTML = `auto: <b>${auto ? "ligado" : "pausado"}</b>`;
+    if (auto) { recarregar(); timer = setInterval(recarregar, 5000); } else clearInterval(timer);
+  });
+  recarregar();
+  timer = setInterval(recarregar, 5000);
+})();
+</script>
+</body>
+</html>

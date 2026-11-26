@@ -1,0 +1,21 @@
+{
+  "tag": "MOTOR-001",
+  "area_id": "BMB",
+  "nome": "Motor da Motobomba Principal",
+  "tipo": "Motor de Indução Trifásico",
+  "confianca": 0.96,
+  "placa": {
+    "fabricante": "weg",
+    "modelo": "W22 IR3 Premium",
+    "num_serie": "108.420.057-1",
+    "potencia": "5 cv / 3,7 kW",
+    "tensao": "220/380 V",
+    "corrente": "13,8 A",
+    "rotacao": "1.730 rpm",
+    "frequencia": "60 Hz",
+    "fp": "0,82",
+    "rendimento": "87,5 %",
+    "isolamento": "Classe F",
+    "protecao": "IP55"
+  }
+}

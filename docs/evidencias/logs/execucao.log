@@ -1,0 +1,49 @@
+2026-11-26 12:13:34 - INFO - Base de execução zerada (medições, eventos, status, baselines, CSV e checkpoint)
+2026-11-26 12:13:34 - INFO - MOTOR-001: ativo criado e vinculado à área BMB
+2026-11-26 12:13:34 - INFO - MOTOR-002: ativo criado e vinculado à área ARC
+2026-11-26 12:13:34 - INFO - MOTOR-003: ativo criado e vinculado à área VNT
+2026-11-26 12:13:34 - INFO - MOTOR-001: 288 medições de baseline geradas (24 h)
+2026-11-26 12:13:34 - INFO - MOTOR-002: 288 medições de baseline geradas (24 h)
+2026-11-26 12:13:34 - INFO - MOTOR-003: 288 medições de baseline geradas (24 h)
+2026-11-26 12:13:34 - INFO - MOTOR-001: baseline treinado com 274 amostras (IsolationForest=sim)
+2026-11-26 12:13:34 - INFO - MOTOR-002: baseline treinado com 274 amostras (IsolationForest=sim)
+2026-11-26 12:13:34 - INFO - MOTOR-003: baseline treinado com 274 amostras (IsolationForest=sim)
+2026-11-26 12:13:34 - INFO - Seed concluído: 3 ativos, 864 medições (42 inválidas), modelos treinados para 3 ativo(s)
+2026-11-26 12:13:34 - INFO - Bot de ocorrências pronto: 3 ativo(s), baseline para 3, IsolationForest para 3, guia de troubleshooting com 4 item(ns)
+2026-11-26 12:13:34 - INFO - Iniciando ciclo de ocorrências
+2026-11-26 12:13:34 - INFO - 180 registros coletados do CSV
+2026-11-26 12:13:34 - INFO - MOTOR-003: [INFO] R7 padrao_atipico: IsolationForest classificou a combinação das grandezas como atípica (score -0.0027)
+2026-11-26 12:13:35 - INFO - MOTOR-002: [INFO] R7 padrao_atipico: IsolationForest classificou a combinação das grandezas como atípica (score -0.0101)
+2026-11-26 12:13:35 - WARNING - MOTOR-002: [ALERTA] R6 desvio_baseline: vibracao = 1.41 mm/s está 3.9 desvios-padrão acima do baseline (média 1.00 mm/s, desvio 0.10)
+2026-11-26 12:13:35 - WARNING - MOTOR-002: status NORMAL -> ALERTA (Alerta)
+2026-11-26 12:13:35 - INFO - MOTOR-001: [INFO] R7 padrao_atipico: IsolationForest classificou a combinação das grandezas como atípica (score -0.0035)
+2026-11-26 12:13:35 - WARNING - MOTOR-001: [ALERTA] R6 desvio_baseline: temperatura = 75.00 °C está 4.7 desvios-padrão acima do baseline (média 67.98 °C, desvio 1.51)
+2026-11-26 12:13:35 - WARNING - MOTOR-001: status NORMAL -> ALERTA (Alerta)
+2026-11-26 12:13:35 - WARNING - MOTOR-002: [ALERTA] R2 vibracao_iso10816: Vibração 1.92 mm/s na zona C (investigar / operação restrita) da ISO 10816 para máquina classe I (zona B até 1.8 mm/s, zona C até 4.5 mm/s)
+2026-11-26 12:13:35 - INFO - MOTOR-001: [INFO] R0 sensor_invalido: Leitura fora do range físico (possível falha de sensor): temperatura fora do range: -50.0
+2026-11-26 12:13:35 - INFO - MOTOR-003: [INFO] R7 padrao_atipico: IsolationForest classificou a combinação das grandezas como atípica (score -0.0127)
+2026-11-26 12:13:35 - WARNING - MOTOR-003: [ALERTA] R6 desvio_baseline: tensao = 213.58 V está 3.9 desvios-padrão abaixo do baseline (média 219.12 V, desvio 1.44)
+2026-11-26 12:13:35 - WARNING - MOTOR-003: status NORMAL -> ALERTA (Alerta)
+2026-11-26 12:13:35 - WARNING - MOTOR-003: [ALERTA] R4 tensao_fora_nominal: Tensão 205.4 V = -6.6 % da nominal (220 V), fora da zona A da IEC 60034-1
+2026-11-26 12:13:35 - WARNING - MOTOR-002: [ALERTA] R6 desvio_baseline: temperatura = 70.30 °C está 4.5 desvios-padrão acima do baseline (média 63.95 °C, desvio 1.42)
+2026-11-26 12:13:36 - WARNING - MOTOR-001: [ALERTA] R1 temperatura_alta: Temperatura 93.9 °C atingiu o limiar de alerta (60 % do limite) da classe F (limite 155 °C; alerta >= 93.0 °C, crítico >= 111.6 °C)
+2026-11-26 12:13:36 - WARNING - MOTOR-001: [ALERTA] R6 desvio_baseline: corrente = 13.90 A está 4.3 desvios-padrão acima do baseline (média 12.39 A, desvio 0.35)
+2026-11-26 12:13:36 - WARNING - MOTOR-002: [ALERTA] R2 vibracao_iso10816: Vibração 3.27 mm/s na zona C (investigar / operação restrita) da ISO 10816 para máquina classe I (zona B até 1.8 mm/s, zona C até 4.5 mm/s)
+2026-11-26 12:13:36 - WARNING - MOTOR-001: [ALERTA] R3 sobrecorrente: Corrente 15.2 A = 111 % da nominal da placa (13.8 A); carga estimada 112 % da potência nominal
+2026-11-26 12:13:36 - WARNING - MOTOR-003: [ALERTA] R6 desvio_baseline: tensao = 210.85 V está 5.8 desvios-padrão abaixo do baseline (média 219.12 V, desvio 1.44)
+2026-11-26 12:13:36 - WARNING - MOTOR-003: status ALERTA -> NORMAL (Operação Normal)
+2026-11-26 12:13:36 - INFO - MOTOR-001: [INFO] R0 sensor_invalido: Leitura fora do range físico (possível falha de sensor): vibracao fora do range: 99.99
+2026-11-26 12:13:36 - WARNING - MOTOR-002: [ALERTA] R6 desvio_baseline: temperatura = 72.60 °C está 6.1 desvios-padrão acima do baseline (média 63.95 °C, desvio 1.42)
+2026-11-26 12:13:36 - ERROR - MOTOR-001: [CRITICO] R1 temperatura_alta: Temperatura 111.9 °C atingiu o limiar crítico (72 % do limite) da classe F (limite 155 °C; alerta >= 93.0 °C, crítico >= 111.6 °C)
+2026-11-26 12:13:36 - WARNING - MOTOR-001: status ALERTA -> CRITICO (Crítico / Manutenção)
+2026-11-26 12:13:36 - ERROR - MOTOR-002: [CRITICO] R2 vibracao_iso10816: Vibração 4.58 mm/s na zona D (dano em curso) da ISO 10816 para máquina classe I (zona B até 1.8 mm/s, zona C até 4.5 mm/s)
+2026-11-26 12:13:36 - WARNING - MOTOR-002: status ALERTA -> CRITICO (Crítico / Manutenção)
+2026-11-26 12:13:36 - WARNING - MOTOR-001: [ALERTA] R6 desvio_baseline: rotacao = 1721.00 rpm está 4.6 desvios-padrão abaixo do baseline (média 1734.65 rpm, desvio 2.96)
+2026-11-26 12:13:36 - WARNING - MOTOR-001: [ALERTA] R3 sobrecorrente: Corrente 15.9 A = 115 % da nominal da placa (13.8 A); carga estimada 118 % da potência nominal
+2026-11-26 12:13:36 - INFO - MOTOR-003: [INFO] R7 padrao_atipico: IsolationForest classificou a combinação das grandezas como atípica (score -0.0016)
+2026-11-26 12:13:36 - WARNING - MOTOR-002: [ALERTA] R6 desvio_baseline: temperatura = 72.20 °C está 5.8 desvios-padrão acima do baseline (média 63.95 °C, desvio 1.42)
+2026-11-26 12:13:36 - ERROR - MOTOR-001: [CRITICO] R1 temperatura_alta: Temperatura 116.5 °C atingiu o limiar crítico (72 % do limite) da classe F (limite 155 °C; alerta >= 93.0 °C, crítico >= 111.6 °C)
+2026-11-26 12:13:37 - ERROR - MOTOR-002: [CRITICO] R2 vibracao_iso10816: Vibração 5.22 mm/s na zona D (dano em curso) da ISO 10816 para máquina classe I (zona B até 1.8 mm/s, zona C até 4.5 mm/s)
+2026-11-26 12:13:37 - WARNING - MOTOR-001: [ALERTA] R3 sobrecorrente: Corrente 15.6 A = 113 % da nominal da placa (13.8 A); carga estimada 115 % da potência nominal
+2026-11-26 12:13:37 - WARNING - MOTOR-001: [ALERTA] R6 desvio_baseline: rotacao = 1724.00 rpm está 3.6 desvios-padrão abaixo do baseline (média 1734.65 rpm, desvio 2.96)
+2026-11-26 12:13:37 - INFO - Ciclo finalizado: 180 leituras (178 válidas), 28 evento(s) gravado(s), 6 mudança(s) de status, interface atualizada

@@ -1,0 +1,122 @@
+{
+  "fonte_id": "iso10816_vibracao",
+  "fonte": "Severidade de vibração ISO 10816-1 (zonas A/B/C/D por classe)",
+  "url": "https://www.toolgrit.com/tools/vibration-severity-checker",
+  "coletado_em": "2026-08-29T22:23:40",
+  "origem": "web",
+  "registros": 16,
+  "dados": [
+    {
+      "zona": "A",
+      "classe": "I",
+      "vib_min_mms": 0.0,
+      "vib_max_mms": 0.71,
+      "condicao": "New machine baseline"
+    },
+    {
+      "zona": "A",
+      "classe": "II",
+      "vib_min_mms": 0.0,
+      "vib_max_mms": 1.12,
+      "condicao": "New machine baseline"
+    },
+    {
+      "zona": "A",
+      "classe": "III",
+      "vib_min_mms": 0.0,
+      "vib_max_mms": 1.8,
+      "condicao": "New machine baseline"
+    },
+    {
+      "zona": "A",
+      "classe": "IV",
+      "vib_min_mms": 0.0,
+      "vib_max_mms": 2.8,
+      "condicao": "New machine baseline"
+    },
+    {
+      "zona": "B",
+      "classe": "I",
+      "vib_min_mms": 0.71,
+      "vib_max_mms": 1.8,
+      "condicao": "Acceptable long-term"
+    },
+    {
+      "zona": "B",
+      "classe": "II",
+      "vib_min_mms": 1.12,
+      "vib_max_mms": 2.8,
+      "condicao": "Acceptable long-term"
+    },
+    {
+      "zona": "B",
+      "classe": "III",
+      "vib_min_mms": 1.8,
+      "vib_max_mms": 4.5,
+      "condicao": "Acceptable long-term"
+    },
+    {
+      "zona": "B",
+      "classe": "IV",
+      "vib_min_mms": 2.8,
+      "vib_max_mms": 7.1,
+      "condicao": "Acceptable long-term"
+    },
+    {
+      "zona": "C",
+      "classe": "I",
+      "vib_min_mms": 1.8,
+      "vib_max_mms": 4.5,
+      "condicao": "Investigate / short-term"
+    },
+    {
+      "zona": "C",
+      "classe": "II",
+      "vib_min_mms": 2.8,
+      "vib_max_mms": 7.1,
+      "condicao": "Investigate / short-term"
+    },
+    {
+      "zona": "C",
+      "classe": "III",
+      "vib_min_mms": 4.5,
+      "vib_max_mms": 11.2,
+      "condicao": "Investigate / short-term"
+    },
+    {
+      "zona": "C",
+      "classe": "IV",
+      "vib_min_mms": 7.1,
+      "vib_max_mms": 18.0,
+      "condicao": "Investigate / short-term"
+    },
+    {
+      "zona": "D",
+      "classe": "I",
+      "vib_min_mms": 4.5,
+      "vib_max_mms": null,
+      "condicao": "Damage occurring"
+    },
+    {
+      "zona": "D",
+      "classe": "II",
+      "vib_min_mms": 7.1,
+      "vib_max_mms": null,
+      "condicao": "Damage occurring"
+    },
+    {
+      "zona": "D",
+      "classe": "III",
+      "vib_min_mms": 11.2,
+      "vib_max_mms": null,
+      "condicao": "Damage occurring"
+    },
+    {
+      "zona": "D",
+      "classe": "IV",
+      "vib_min_mms": 18.0,
+      "vib_max_mms": null,
+      "condicao": "Damage occurring"
+    }
+  ]
+}

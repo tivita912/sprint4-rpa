@@ -1,0 +1,180 @@
+{
+  "gerado_em": "2026-11-26T12:11:55",
+  "cenario_normal": {
+    "rodadas": 300,
+    "leituras": 900,
+    "eventos_por_severidade": {
+      "ALERTA": 7,
+      "INFO": 13
+    },
+    "eventos_por_origem_severidade": {
+      "ml:ALERTA": 7,
+      "ml:INFO": 13
+    },
+    "mudancas_de_status": 14,
+    "falsos_alarmes_gravados": 7,
+    "falsos_alarmes_por_regra": {
+      "R6": 7
+    },
+    "leituras_com_falso_alarme": 7,
+    "taxa_leituras_com_falso_alarme_pct": 0.78
+  },
+  "cenario_degradacao": [
+    {
+      "semente": 7,
+      "eventos_por_severidade": {
+        "ALERTA": 17,
+        "CRITICO": 4,
+        "INFO": 7
+      },
+      "eventos_por_origem_severidade": {
+        "ml:ALERTA": 10,
+        "ml:INFO": 5,
+        "regra:ALERTA": 7,
+        "regra:CRITICO": 4,
+        "sistema:INFO": 2
+      },
+      "mudancas_de_status": 6,
+      "status_final": {
+        "MOTOR-001": "CRITICO",
+        "MOTOR-002": "CRITICO",
+        "MOTOR-003": "NORMAL"
+      },
+      "status_final_esperado_atingido": true,
+      "antecedencia_ml_sobre_regra_s": {
+        "MOTOR-001": 55,
+        "MOTOR-002": 20,
+        "MOTOR-003": 15
+      }
+    },
+    {
+      "semente": 11,
+      "eventos_por_severidade": {
+        "ALERTA": 22,
+        "CRITICO": 4,
+        "INFO": 3
+      },
+      "eventos_por_origem_severidade": {
+        "ml:ALERTA": 13,
+        "ml:INFO": 1,
+        "regra:ALERTA": 9,
+        "regra:CRITICO": 4,
+        "sistema:INFO": 2
+      },
+      "mudancas_de_status": 12,
+      "status_final": {
+        "MOTOR-001": "CRITICO",
+        "MOTOR-002": "CRITICO",
+        "MOTOR-003": "NORMAL"
+      },
+      "status_final_esperado_atingido": true,
+      "antecedencia_ml_sobre_regra_s": {
+        "MOTOR-001": 60,
+        "MOTOR-002": 80,
+        "MOTOR-003": 75
+      }
+    },
+    {
+      "semente": 23,
+      "eventos_por_severidade": {
+        "ALERTA": 18,
+        "CRITICO": 4,
+        "INFO": 4
+      },
+      "eventos_por_origem_severidade": {
+        "ml:ALERTA": 10,
+        "ml:INFO": 2,
+        "regra:ALERTA": 8,
+        "regra:CRITICO": 4,
+        "sistema:INFO": 2
+      },
+      "mudancas_de_status": 6,
+      "status_final": {
+        "MOTOR-001": "CRITICO",
+        "MOTOR-002": "CRITICO",
+        "MOTOR-003": "NORMAL"
+      },
+      "status_final_esperado_atingido": true,
+      "antecedencia_ml_sobre_regra_s": {
+        "MOTOR-001": 50,
+        "MOTOR-002": 20,
+        "MOTOR-003": 15
+      }
+    },
+    {
+      "semente": 42,
+      "eventos_por_severidade": {
+        "ALERTA": 17,
+        "CRITICO": 4,
+        "INFO": 4
+      },
+      "eventos_por_origem_severidade": {
+        "ml:ALERTA": 10,
+        "ml:INFO": 2,
+        "regra:ALERTA": 7,
+        "regra:CRITICO": 4,
+        "sistema:INFO": 2
+      },
+      "mudancas_de_status": 10,
+      "status_final": {
+        "MOTOR-001": "CRITICO",
+        "MOTOR-002": "CRITICO",
+        "MOTOR-003": "NORMAL"
+      },
+      "status_final_esperado_atingido": true,
+      "antecedencia_ml_sobre_regra_s": {
+        "MOTOR-001": 85,
+        "MOTOR-002": 20,
+        "MOTOR-003": 40
+      }
+    },
+    {
+      "semente": 99,
+      "eventos_por_severidade": {
+        "ALERTA": 17,
+        "CRITICO": 4,
+        "INFO": 4
+      },
+      "eventos_por_origem_severidade": {
+        "ml:ALERTA": 9,
+        "ml:INFO": 2,
+        "regra:ALERTA": 8,
+        "regra:CRITICO": 4,
+        "sistema:INFO": 2
+      },
+      "mudancas_de_status": 6,
+      "status_final": {
+        "MOTOR-001": "CRITICO",
+        "MOTOR-002": "CRITICO",
+        "MOTOR-003": "NORMAL"
+      },
+      "status_final_esperado_atingido": true,
+      "antecedencia_ml_sobre_regra_s": {
+        "MOTOR-001": 55,
+        "MOTOR-002": 25,
+        "MOTOR-003": 5
+      }
+    }
+  ],
+  "resumo": {
+    "execucoes_degradacao": 5,
+    "status_final_esperado_atingido": 5,
+    "antecedencia_ml_s_por_motor": {
+      "MOTOR-001": {
+        "min": 50,
+        "max": 85,
+        "media": 61.0
+      },
+      "MOTOR-002": {
+        "min": 20,
+        "max": 80,
+        "media": 33.0
+      },
+      "MOTOR-003": {
+        "min": 5,
+        "max": 75,
+        "media": 30.0
+      }
+    }
+  }
+}

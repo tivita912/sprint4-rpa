@@ -1,0 +1,17 @@
+2026-11-26 12:13:34 - INFO - Iniciando coleta externa: 5 fonte(s) (offline)
+2026-11-26 12:13:34 - INFO - [classes_isolamento] usando snapshot em cache: classes_isolamento.html
+2026-11-26 12:13:34 - INFO - [classes_isolamento] 10 registro(s) estruturado(s) -> saida/classes_isolamento.json / .csv
+2026-11-26 12:13:34 - INFO - [codigo_ip] usando snapshot em cache: codigo_ip.html
+2026-11-26 12:13:34 - INFO - [codigo_ip] 20 registro(s) estruturado(s) -> saida/codigo_ip.json / .csv
+2026-11-26 12:13:34 - INFO - [eficiencia_ie3] usando snapshot em cache: eficiencia_ie3.html
+2026-11-26 12:13:34 - INFO - [eficiencia_ie3] 180 registro(s) estruturado(s) -> saida/eficiencia_ie3.json / .csv
+2026-11-26 12:13:34 - INFO - [iso10816_vibracao] usando snapshot em cache: iso10816_vibracao.html
+2026-11-26 12:13:34 - INFO - [iso10816_vibracao] 16 registro(s) estruturado(s) -> saida/iso10816_vibracao.json / .csv
+2026-11-26 12:13:34 - INFO - [guia_troubleshooting] usando snapshot em cache: guia_troubleshooting.html
+2026-11-26 12:13:34 - INFO - [guia_troubleshooting] 4 registro(s) estruturado(s) -> saida/guia_troubleshooting.json / .csv
+2026-11-26 12:13:34 - INFO - Coleta finalizada: 5 ok, 0 com erro -> scraping/saida/dados_externos.json
+2026-11-26 12:13:34 - INFO - MOTOR-001: contexto técnico com 14 chave(s) (limite térmico=155.0 °C, ISO 10816 classe I, IE3 mín=89.5%)
+2026-11-26 12:13:34 - INFO - MOTOR-002: contexto técnico com 14 chave(s) (limite térmico=155.0 °C, ISO 10816 classe I, IE3 mín=89.5%)
+2026-11-26 12:13:34 - INFO - MOTOR-003: contexto técnico com 14 chave(s) (limite térmico=155.0 °C, ISO 10816 classe I, IE3 mín=89.5%)
+2026-11-26 12:13:34 - INFO - Guia de troubleshooting: 4 item(ns) gravado(s)
+2026-11-26 12:13:34 - INFO - Contexto exportado -> scraping/saida/contexto_ativos.json

@@ -1,0 +1,34 @@
+{
+  "fonte_id": "guia_troubleshooting",
+  "fonte": "Guia de troubleshooting de motores de indução",
+  "url": "https://www.greentec-corp.com/induction-motor-troubleshooting/",
+  "coletado_em": "2026-08-29T22:23:42",
+  "origem": "web",
+  "registros": 4,
+  "dados": [
+    {
+      "categoria": "vibracao",
+      "sintoma": "Excessive noise (grinding, squealing) or severe vibration.",
+      "causa": "Bearing wear (often due to poor lubrication-wrong type, too much, or too little) or misalignment with the coupled equipment.",
+      "acao": "If audible, the motor is nearing failure and needs immediate service. Use vibration analysis for the earliest warning."
+    },
+    {
+      "categoria": "aquecimento",
+      "sintoma": "Tripped circuit breaker, burnt/acrid smell, visible scorching.",
+      "causa": "Insulation breakdown from chronic overheating, moisture, or voltage spikes. This is the most catastrophic failure.",
+      "acao": "Use a megohmmeter (megger) to test the winding insulation resistance. If low, the motor needs a rewind or replacement. Prevention is key: control motor temperature."
+    },
+    {
+      "categoria": "aquecimento",
+      "sintoma": "The motor runs hot with no obvious external cause.",
+      "causa": "Even a small (over 1%) difference in voltage across the three phases. This severely increases winding current and temperature.",
+      "acao": "Immediately measure the line voltages. Investigate the power supply or wiring leading to the motor to balance the voltage."
+    },
+    {
+      "categoria": "vibracao",
+      "sintoma": "Pulsating torque, high current draw, increased vibration.",
+      "causa": "Broken or cracked bars in the squirrel cage rotor, often resulting from thermal stress due to frequent starts and stops.",
+      "acao": "These are harder to spot but are characteristic of high-stress applications."
+    }
+  ]
+}

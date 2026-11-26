@@ -1,0 +1,1166 @@
+﻿﻿﻿﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibration Severity Checker (ISO 10816)</title>
+    <meta name="description" content="Classify machine vibration against ISO 10816 severity zones A through D. Enter velocity in mm/s, pick your machine group, get a clear rating.">
+        <meta name="keywords" content="vibration severity ISO 10816, machine vibration analysis, vibration velocity mm/s in/s, vibration zone classification, predictive maintenance vibration">
+    
+        
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.toolgrit.com/tools/vibration-severity-checker">
+    <meta property="og:title" content="Vibration Severity Checker (ISO 10816)">
+    <meta property="og:description" content="Classify machine vibration against ISO 10816 severity zones A through D. Enter velocity in mm/s, pick your machine group, get a clear rating.">
+    <meta property="og:image" content="https://www.toolgrit.com/assets/Logos/logo-dark-wide-768.png">
+    <meta property="og:site_name" content="ToolGrit">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vibration Severity Checker (ISO 10816)">
+    <meta name="twitter:description" content="Classify machine vibration against ISO 10816 severity zones A through D. Enter velocity in mm/s, pick your machine group, get a clear rating.">
+    <meta name="twitter:image" content="https://www.toolgrit.com/assets/Logos/logo-dark-wide-768.png">
+
+    <!-- Site Verification -->
+        
+        <link rel="canonical" href="https://www.toolgrit.com/tools/vibration-severity-checker">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/Icons/favicon-192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/Icons/apple-touch-icon.png">
+
+    <!-- Preload: hero image (LCP element, responsive — homepage only) + self-hosted font -->
+        <link rel="preload" href="/assets/fonts/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+    <!-- Theme: prevent flash of wrong theme -->
+    <script>
+        (function(){var t=localStorage.getItem('tg-theme');if(t==='light')document.documentElement.setAttribute('data-theme','light');})();
+    </script>
+
+    <!-- Critical CSS (inlined for instant above-the-fold render) -->
+    <style>:root{--color-primary:#FB8500;--color-primary-dark:#e07600;--color-primary-light:#ffa033;--color-accent:#2ea3f2;--color-accent-dark:#1a8fd8;--color-header-bg:#a35600;--color-bg:#111827;--color-bg-alt:#1a2235;--color-bg-dark:#0d1117;--color-bg-darker:#080c11;--color-text:#e5e7eb;--color-text-light:#9ca3af;--color-text-muted:#9199a5;--color-border:#374151;--color-border-light:#1f2937;--cat-hvac:#e74c3c;--cat-electrical:#f39c12;--cat-industrial:#3498db;--cat-safety:#2ecc71;--cat-productivity:#9b59b6;--cat-agriculture:#27ae60;--cat-municipal:#1abc9c;--cat-emissions:#e67e22;--cat-shops:#8b5cf6;--cat-machinist:#4a90d9;--cat-woodworking:#a0522d;--cat-solar:#d4a017;--cat-geology:#8B6914;--cat-foodservice:#c0392b;--cat-marine:#006994;--cat-hardscaping:#78909c;--cat-arboriculture:#2d6a4f;--cat-events:#e91e63;--cat-structural:#546e7a;--space-xs:0.25rem;--space-sm:0.5rem;--space-md:1rem;--space-lg:1.5rem;--space-xl:2rem;--space-xxl:3rem;--space-xxxl:4rem;--font-family:'Open Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-size-sm:0.875rem;--font-size-base:1rem;--font-size-lg:1.125rem;--font-size-xl:1.25rem;--font-size-2xl:1.5rem;--font-size-3xl:2rem;--font-size-4xl:2.5rem;--font-size-5xl:3.5rem;--radius-sm:6px;--radius-md:10px;--radius-lg:16px;--radius-xl:24px;--shadow-sm:0 1px 3px rgba(0,0,0,0.3);--shadow-md:0 4px 12px rgba(0,0,0,0.4);--shadow-lg:0 8px 30px rgba(0,0,0,0.5);--shadow-xl:0 12px 40px rgba(0,0,0,0.6);--container-width:1200px;--header-height:70px}[data-theme="light"]{--color-bg:#ffffff;--color-bg-alt:#f8f9fa;--color-bg-dark:#1a1a2e;--color-bg-darker:#0f0f1e;--color-text:#2d3436;--color-text-light:#636e72;--color-text-muted:#657380;--color-primary:#b85e00;--color-primary-dark:#a05200;--color-primary-light:#d97706;--color-accent:#1b6fa3;--color-accent-dark:#155d8a;--color-border:#dfe6e9;--color-border-light:#eef1f3;--shadow-sm:0 1px 3px rgba(0,0,0,0.08);--shadow-md:0 4px 12px rgba(0,0,0,0.1);--shadow-lg:0 8px 30px rgba(0,0,0,0.12);--shadow-xl:0 12px 40px rgba(0,0,0,0.15)}*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font-family);font-size:var(--font-size-base);line-height:1.6;color:var(--color-text);background:var(--color-bg);-webkit-font-smoothing:antialiased}.site-header{background:var(--color-header-bg);position:sticky;top:0;z-index:1000;box-shadow:0 2px 8px rgba(0,0,0,0.15)}.header-container{max-width:var(--container-width);margin:0 auto;padding:0 var(--space-lg);display:flex;align-items:center;justify-content:space-between;height:var(--header-height)}.site-logo-img{height:50px;width:auto;display:block;object-fit:contain}.site-nav ul{display:flex;list-style:none;gap:var(--space-xs)}.site-nav a{color:#fff;padding:var(--space-sm) var(--space-md);border-radius:var(--radius-sm);font-weight:600;font-size:var(--font-size-sm);text-transform:uppercase;letter-spacing:0.04em;transition:background .2s,color .2s}.header-actions{display:flex;align-items:center;gap:var(--space-md)}.btn-explore{background:#fff;color:var(--color-header-bg);padding:var(--space-sm) var(--space-lg);border-radius:50px;font-weight:700;font-size:var(--font-size-sm);text-transform:uppercase;letter-spacing:0.04em;transition:transform .2s,box-shadow .2s;text-decoration:none}.mobile-nav-toggle{display:none}.hero{color:#fff;padding:var(--space-xxxl) 0;text-align:center}.hero h1{color:#fff;font-size:var(--font-size-5xl);margin-bottom:var(--space-md)}.hero .lead{font-size:var(--font-size-xl);color:rgba(255,255,255,0.8);max-width:700px;margin:0 auto var(--space-xl)}.container{max-width:var(--container-width);margin:0 auto;padding:0 var(--space-lg)}.btn{display:inline-flex;align-items:center;gap:var(--space-sm);padding:.75rem 1.5rem;border-radius:var(--radius-md);font-weight:600;font-size:var(--font-size-base);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:all .2s}.btn-primary{background:var(--color-primary);color:#1a1a1a}.btn-white{background:#fff;color:#1a1a1a}.btn-lg{padding:1rem 2rem;font-size:var(--font-size-lg)}a{color:var(--color-primary);text-decoration:none;transition:color .2s}.tool-search{max-width:520px;margin:0 auto var(--space-xl)}.tool-search-wrap{position:relative;display:flex;align-items:center}.tool-search-icon{position:absolute;left:var(--space-md);width:20px;height:20px;color:var(--color-text-muted);pointer-events:none}.tool-search-input{width:100%;padding:.75rem 2.75rem;border:2px solid var(--color-border);border-radius:50px;background:var(--color-bg);color:var(--color-text);font-family:var(--font-family);font-size:var(--font-size-base)}</style>
+
+    <!-- Full stylesheet -->
+        <link rel="stylesheet" href="/css/styles.min.css?v=1787943104">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.toolgrit.com/#website",
+          "url": "https://www.toolgrit.com/",
+          "name": "ToolGrit",
+          "description": "ToolGrit provides free online calculators and tools for HVAC technicians, electricians, industrial workers, farmers, and DIYers. All tools run in your browser with no sign-ups, no popup ads, and no data selling.",
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.toolgrit.com/tools?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.toolgrit.com/#organization",
+          "name": "ToolGrit",
+          "url": "https://www.toolgrit.com/",
+          "logo": "https://www.toolgrit.com/assets/Logos/logo-dark-wide-768.png",
+          "description": "ToolGrit provides free online calculators and tools for HVAC technicians, electricians, industrial workers, farmers, and DIYers. All tools run in your browser with no sign-ups, no popup ads, and no data selling.",
+          "foundingDate": "2025"
+                    ,"sameAs": ["https://www.facebook.com/profile.php?id=61579724470877"]
+                  }
+      ]
+    }
+    </script>
+
+            <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.toolgrit.com/"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Tools",
+            "item": "https://www.toolgrit.com/tools"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Shops & Outbuildings",
+            "item": "https://www.toolgrit.com/tools?category=shops"
+        },
+        {
+            "@type": "ListItem",
+            "position": 4,
+            "name": "Vibration Severity Checker",
+            "item": "https://www.toolgrit.com/tools/vibration-severity-checker"
+        }
+    ]
+}    </script>
+    
+        <script type="application/ld+json">
+    [
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Vibration Severity Checker",
+        "description": "Assess machine vibration severity per ISO 10816. Enter velocity readings and get zone classification with maintenance recommendations.",
+        "url": "https://www.toolgrit.com/tools/vibration-severity-checker",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web Browser",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "creator": {
+            "@type": "Organization",
+            "name": "ToolGrit",
+            "url": "https://www.toolgrit.com"
+        }
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is ISO 10816 and how is it used for vibration monitoring?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "ISO 10816 is a legacy international standard family for evaluating machine vibration by measurements on non-rotating parts (bearing housings, structural supports). The app carries a widely circulated ISO 10816-1 Class I-IV guideline zone table for broadband velocity screening. ISO 10816-1 has been withdrawn and replaced by the ISO 20816 series, and alarm/trip limits must come from the applicable machine-specific standard, OEM limits, risk policy, and qualified analyst review."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the difference between vibration velocity, displacement, and acceleration?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Displacement (mils or micrometers) measures how far the surface moves and is most useful for low-frequency vibration below 600 CPM. Velocity (in/s or mm/s) measures how fast the surface moves and is the standard measurement for general machinery vibration between 600 and 60,000 CPM because it correlates well with vibration severity across a broad frequency range. Acceleration (g) measures force and is best for high-frequency vibration above 60,000 CPM, particularly bearing defects and gear mesh."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What vibration level is acceptable for a standard industrial motor?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The legacy Class II table places 2.8 mm/s RMS at the Zone B/C boundary and 7.1 mm/s RMS at the Zone C/D boundary, but those are screening rows, not a motor acceptance limit. Actual acceptability depends on the motor, driven equipment, bearings, foundation, speed, measurement location, applicable ISO 20816 part, OEM limits, commissioning contract, and qualified vibration analyst review."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How often should I take vibration readings on rotating equipment?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Industry best practice is monthly readings for most process-critical rotating equipment. Equipment showing stable Zone A/B vibration can be extended to bi-monthly or quarterly. Any machine in Zone C should be monitored weekly or bi-weekly to track the rate of change. Zone D equipment needs continuous online monitoring or daily manual checks until corrective action is taken. NEMA MG-1 and API 610/541 provide additional guidance for specific equipment types."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What causes 1X RPM vibration in rotating machinery?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Vibration at 1&times; running speed is predominantly caused by mass imbalance - uneven weight distribution around the axis of rotation. Other 1&times; causes include bent shafts, eccentric rotors, and thermal bowing. Imbalance produces a sinusoidal vibration at exactly 1&times; RPM with relatively stable amplitude. If the 1&times; amplitude changes with temperature, suspect thermal bow. If it changes with load, suspect eccentricity. Field balancing typically reduces 1&times; vibration by 70-90% in a single correction."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What does 2X RPM vibration indicate?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Strong vibration at 2&times; running speed is the classic signature of shaft misalignment, both angular and offset. Misalignment forces the shaft coupling to flex twice per revolution, producing a dominant 2&times; component. Other causes of 2&times; vibration include cracked shafts, stiffness asymmetry, and looseness. When the 2&times; amplitude exceeds 50% of the 1&times; amplitude, misalignment is the primary suspect. Verify with coupling alignment measurements using dial indicators or laser alignment tools."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I convert between in/s peak and mm/s RMS?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "For a sinusoidal vibration signal: mm/s RMS = in/s peak &times; 25.4 &divide; 1.414 = in/s peak &times; 17.96. So 0.3 in/s peak equals approximately 5.4 mm/s RMS. Real machine vibration is not purely sinusoidal, so this conversion is approximate. For broadband vibration with multiple frequency components, the actual RMS-to-peak ratio can range from 1.4 to 4.0 or higher. When in doubt, set your analyzer to measure directly in the unit your severity standard uses."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the difference between ISO 10816 and ISO 20816?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "ISO 20816 is the replacement series for ISO 10816. Current use should start with the machine-specific ISO 20816 part and OEM/contract limits, not this legacy Class I-IV table. The app keeps the old table only as a disclosed screening reference because it remains widely circulated in maintenance discussions."
+                }
+            }
+        ]
+    },
+    {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to Use the Vibration Severity Checker",
+        "description": "Check vibration severity for rotating machinery against the widely used legacy ISO 10816-1 classification zones. Enter vibration velocity in mm/s or in/s (RMS, peak, or peak-to-peak with a disclosed sinusoidal conversion) and select the machine class (Class I-IV by power and foundation) to get a severity screen from Zone A (new machine condition) through Zone D (damage may be occurring). Includes the Class I-IV zone boundary reference table, a common fault-frequency diagnostic prompt, and measurement guidelines. ISO 10816-1 has been replaced by the ISO 20816 series; treat zone results as a screening guideline, not an acceptance limit, alarm/trip setpoint, reliability verdict, or operating decision.",
+        "totalTime": "PT5M",
+        "tool": {
+            "@type": "HowToTool",
+            "name": "Web browser"
+        },
+        "step": [
+            {
+                "@type": "HowToStep",
+                "position": 1,
+                "name": "Select Machine Class",
+                "text": "Choose the legacy ISO 10816-1 machine classification: Class I (small machines up to 15 kW), Class II (medium machines 15-75 kW), Class III (large machines over 75 kW on rigid foundations), or Class IV (large machines on flexible foundations). Different classes have different severity thresholds."
+            },
+            {
+                "@type": "HowToStep",
+                "position": 2,
+                "name": "Enter Vibration Reading",
+                "text": "Input the overall vibration velocity value from your analyzer or portable meter in mm/s or in/s, and tell the tool whether the reading is RMS, peak, or peak-to-peak. Peak readings are converted to RMS using a disclosed sinusoidal assumption; direct RMS measurement is recommended."
+            },
+            {
+                "@type": "HowToStep",
+                "position": 3,
+                "name": "Review Severity Calculator",
+                "text": "See the legacy zone classification: Zone A (new/reconditioned baseline), Zone B (legacy long-term-operation screen), Zone C (investigation prompt), or Zone D (urgent review prompt). Each zone shows the velocity ranges for your machine class."
+            },
+            {
+                "@type": "HowToStep",
+                "position": 4,
+                "name": "Reconcile Before Setpoint Decisions",
+                "text": "Zone boundaries are general screening guidelines, not alarm/trip setpoints. Reconcile the result with the applicable current ISO 20816 machine-specific part, manufacturer acceptance limits, and your facility monitoring program before programming setpoints or making operating decisions."
+            }
+        ]
+    }
+]    </script>
+    
+    <!-- Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-4C5EFZ1ZLL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-4C5EFZ1ZLL', {
+            'anonymize_ip': true,
+            'cookie_flags': 'SameSite=None;Secure'
+        });
+    </script>
+    </head>
+<body>
+    <a href="#main-content" class="sr-only sr-only-focusable">Skip to main content</a>
+    <header class="site-header" role="banner">
+        <div class="header-container">
+            <a class="site-logo-link" href="/" title="ToolGrit - Home">
+                <img src="/assets/Logos/logo-gray-220.webp"
+                     srcset="/assets/Logos/logo-gray-220.webp 220w, /assets/Logos/logo-gray.webp 551w"
+                     sizes="(max-width: 768px) 190px, 108px"
+                     alt="ToolGrit" class="site-logo-img" width="220" height="101">
+            </a>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <ul role="list">
+                    <li><a href="/" >Home</a></li>
+                    <li><a href="/tools" >Tools</a></li>
+                    <li><a href="/guides" >Guides</a></li>
+                    <li><a href="/pro" >Pro</a></li>
+                    <li><a href="/about" >About</a></li>
+                    <li><a href="/contact" >Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="/tools" class="btn-explore">Explore Tools</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+                <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <div class="header-container">
+            <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+                                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                                        <a href="/" itemprop="item">
+                        <span itemprop="name">Home</span>
+                    </a>
+                                        <meta itemprop="position" content="1" />
+                </li>
+                                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                                        <a href="/tools" itemprop="item">
+                        <span itemprop="name">Tools</span>
+                    </a>
+                                        <meta itemprop="position" content="2" />
+                </li>
+                                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                                        <a href="/tools?category=shops" itemprop="item">
+                        <span itemprop="name">Shops &amp; Outbuildings</span>
+                    </a>
+                                        <meta itemprop="position" content="3" />
+                </li>
+                                <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                                        <span itemprop="name">Vibration Severity Checker</span>
+                                        <meta itemprop="position" content="4" />
+                </li>
+                            </ol>
+        </div>
+    </nav>
+    
+    <main id="main-content">
+
+<!-- Tool Header -->
+<section class="tool-page-header">
+    <div class="container">
+        <div class="tool-header-meta">
+            <a href="/tools?category=shops" class="tool-card-badge tool-header-category-link badge-shops">Shops &amp; Outbuildings</a>
+                        <span class="tool-card-status status-live">Free</span>
+                        <span class="pro-badge">Pro Features Available</span>
+                                    <div class="tg-tool-actions">
+                <button class="tg-icon-btn" id="bookmarkBrowserBtn" type="button" aria-label="Bookmark this page in your browser">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                </button>
+                <button class="tg-icon-btn" id="myToolsBtn" type="button" data-slug="vibration-severity-checker" aria-label="Save to My Tools list">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </button>
+            </div>
+        </div>
+        <h1>Vibration Severity Checker - ISO 10816 / 20816 Zone Classification for Rotating Equipment</h1>
+        <p>Classify machine vibration levels against ISO 10816 &amp; ISO 20816 standards for pumps, motors, fans, compressors &amp; turbines</p>
+                <div class="tool-header-links">
+            <a href="/guides/vibration-analysis-basics" class="tool-field-guide-link">
+                Field guide: <span class="tool-field-guide-title">Vibration Analysis Basics: ISO 10816, Severity Zones &amp; Machine Classes</span> <span aria-hidden="true">&rarr;</span>
+            </a>
+        </div>
+            </div>
+</section>
+
+<!-- Pro Preview Banner (shown on Pro-tier tools during free preview) -->
+<section class="pro-preview-banner">
+    <div class="container" style="text-align: center; padding: var(--space-sm) var(--space-md);">
+        <p style="margin: 0; font-size: 0.85rem; color: var(--color-accent); font-weight: 600;">
+            <span style="background: color-mix(in srgb, var(--color-accent) 15%, transparent); padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; letter-spacing: 0.05em; margin-right: 0.5rem;">PREVIEW</span>
+            All Pro features are currently free for a limited time. No license key required.
+        </p>
+    </div>
+</section>
+
+
+<!-- Tool Embed -->
+<section class="tool-embed-wrapper has-partner-rail" id="tool-app">
+    <div class="container">
+                <div class="tool-embed-toolbar" data-tool-slug="vibration-severity-checker">
+            <span class="tool-embed-label">Shops &amp; Outbuildings</span>
+            <div class="tool-embed-actions">
+                                <a href="#tg-gear" class="tool-action-btn tool-action-btn--gear" data-tool-action="affiliate_teaser_click" title="Jump to gear picks for this tool">
+                    <span>Gear for this job</span> <span aria-hidden="true">&darr;</span>
+                </a>
+                                <a href="/donate" class="tool-action-btn tool-action-btn--donate" data-tool-action="donate_click" title="Chip in — keeps these tools free">
+                    <span>&#x2615; Buy me a coffee</span>
+                </a>
+                <a href="/apps/vibration-severity-calc/index.html?page=vibration-severity-checker" target="_blank" rel="noopener" class="tool-action-btn" data-tool-action="tool_popout_click" title="Open in new tab">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    <span>Pop Out</span>
+                </a>
+            </div>
+        </div>
+        <script>
+        (function () {
+            var toolbar = document.querySelector('.tool-embed-toolbar[data-tool-slug]');
+            if (!toolbar) return;
+            toolbar.querySelectorAll('[data-tool-action]').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    if (typeof gtag === 'function') {
+                        gtag('event', link.getAttribute('data-tool-action'), {
+                            tool_slug: toolbar.getAttribute('data-tool-slug'),
+                            placement: 'tool_toolbar'
+                        });
+                    }
+                });
+            });
+        })();
+        </script>
+        <div class="tool-iframe-container">
+            <iframe
+                id="toolIframe"
+                src="/apps/vibration-severity-calc/index.html?page=vibration-severity-checker"
+                title="Vibration Severity Checker"
+                loading="eager"
+                allow="clipboard-write"
+                sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms allow-downloads allow-top-navigation allow-modals"
+            ></iframe>
+            <script>
+            // Auto-resize iframe to match app content height
+            (function() {
+                var iframe = document.getElementById('toolIframe');
+                if (!iframe) return;
+                function syncHeight() {
+                    try {
+                        var h = iframe.contentDocument.documentElement.scrollHeight;
+                        if (h && h > 200) {
+                            iframe.style.height = h + 'px';
+                            iframe.parentElement.style.minHeight = 'auto';
+                        }
+                    } catch(e) {}
+                }
+                iframe.addEventListener('load', function() {
+                    syncHeight();
+                    // Send Pro gate mode to iframe (free = preview, gated = require key)
+                    try {
+                        iframe.contentWindow.postMessage({
+                            type: 'tg_pro_mode',
+                            mode: 'free'
+                        }, '*');
+                    } catch(e) {}
+                    // Re-check periodically for dynamic content changes
+                    var checks = 0;
+                    var interval = setInterval(function() {
+                        syncHeight();
+                        if (++checks > 30) clearInterval(interval);
+                    }, 500);
+                    // Also use ResizeObserver if available
+                    try {
+                        var ro = new ResizeObserver(function() { syncHeight(); });
+                        ro.observe(iframe.contentDocument.body);
+                    } catch(e) {}
+                });
+            })();
+
+            // URL state sharing - handle tg_share_request from iframe
+            (function() {
+                var iframe = document.getElementById('toolIframe');
+                window.addEventListener('message', function(event) {
+                    if (!event.data || event.data.type !== 'tg_share_request') return;
+                    // Validate the message came from our iframe
+                    if (iframe && event.source !== iframe.contentWindow) return;
+                    var encoded = event.data.encodedState;
+                    if (!encoded || !/^[A-Za-z0-9_-]+$/.test(encoded)) return;
+                    // Build parent-page share URL with ?s= param
+                    var url = new URL(window.location.href);
+                    url.searchParams.set('s', encoded);
+                    // Remove any other noise params
+                    var shareUrl = url.toString();
+                    // Copy to clipboard and notify iframe
+                    var origin = window.location.origin;
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(shareUrl).then(
+                            function() {
+                                if (iframe && iframe.contentWindow) {
+                                    iframe.contentWindow.postMessage({ type: 'tg_share_copied' }, origin);
+                                }
+                            },
+                            function() {
+                                if (iframe && iframe.contentWindow) {
+                                    iframe.contentWindow.postMessage({ type: 'tg_share_failed' }, origin);
+                                }
+                            }
+                        );
+                    } else {
+                        // Fallback: execCommand
+                        try {
+                            var ta = document.createElement('textarea');
+                            ta.value = shareUrl;
+                            ta.style.cssText = 'position:fixed;left:-9999px;opacity:0';
+                            document.body.appendChild(ta);
+                            ta.select();
+                            document.execCommand('copy');
+                            document.body.removeChild(ta);
+                            if (iframe && iframe.contentWindow) {
+                                iframe.contentWindow.postMessage({ type: 'tg_share_copied' }, origin);
+                            }
+                        } catch(e) {
+                            if (iframe && iframe.contentWindow) {
+                                iframe.contentWindow.postMessage({ type: 'tg_share_failed' }, origin);
+                            }
+                        }
+                    }
+                });
+            })();
+            </script>
+        </div>
+
+            <aside class="tg-partner-rail" data-tool-slug="vibration-severity-checker" aria-label="Tool partners and resources" style="display:none">
+        
+                <section class="tg-partner-rail-card tg-partner-rail-card--gear">
+            <div class="tg-partner-rail-heading">
+                <h2>Vibration screening kit</h2>
+                <span class="tg-partner-rail-chip">Partner</span>
+            </div>
+                        <p class="tg-partner-rail-intro">Portable condition-monitoring tools for vibration severity checks.</p>
+                        <ul class="tg-partner-rail-links">
+                                <li>
+                    <a href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=portable-vibration-meter-iso-10816" target="_blank" rel="sponsored nofollow noopener" data-partner-id="amazon_industrial" data-affiliate-item="portable-vibration-meter-iso-10816" data-link-type="amazon_search">
+                        <span>Portable vibration meter</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </li>
+                                <li>
+                    <a href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=magnetic-accelerometer-vibration-sensor" target="_blank" rel="sponsored nofollow noopener" data-partner-id="amazon_industrial" data-affiliate-item="magnetic-accelerometer-vibration-sensor" data-link-type="amazon_search">
+                        <span>Magnetic accelerometer</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </li>
+                                <li>
+                    <a href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=steelman-mechanics-stethoscope" target="_blank" rel="sponsored nofollow noopener" data-partner-id="amazon_industrial" data-affiliate-item="steelman-mechanics-stethoscope" data-link-type="amazon_search">
+                        <span>Steelman mechanics stethoscope</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </li>
+                                <li>
+                    <a href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=fluke-62-max-infrared-thermometer" target="_blank" rel="sponsored nofollow noopener" data-partner-id="amazon_industrial" data-affiliate-item="fluke-62-max-infrared-thermometer" data-link-type="amazon_search">
+                        <span>Fluke 62 MAX+ IR thermometer</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </li>
+                            </ul>
+                        <a class="tg-partner-rail-disclosure" href="/affiliate-disclosure">Affiliate disclosure</a>
+        </section>
+            </aside>
+    <script>
+    (function () {
+        // Ben 2026-08-28: the rail rests beside the calculator, then floats
+        // with the viewport once its natural top reaches the hold top (the
+        // .is-floating rule in styles.css). True sticky cannot ride past the
+        // short embed wrapper, hence this handoff. No-JS fallback: at rest.
+        var rail = document.querySelector('.tg-partner-rail');
+        if (!rail || !window.matchMedia || !window.requestAnimationFrame) return;
+        var mq = window.matchMedia('(min-width: 1808px)');
+        var naturalTop = 0, holdTop = 94, ticking = false;
+        function measure() {
+            rail.classList.remove('is-floating');
+            naturalTop = rail.getBoundingClientRect().top + window.scrollY;
+            rail.classList.add('is-floating');
+            // computed top of the fixed state resolves the CSS calc() to px,
+            // so the threshold always matches the stylesheet.
+            holdTop = parseFloat(window.getComputedStyle(rail).top) || holdTop;
+            rail.classList.remove('is-floating');
+            update();
+        }
+        function update() {
+            if (!mq.matches) { rail.classList.remove('is-floating'); return; }
+            rail.classList.toggle('is-floating', window.scrollY > naturalTop - holdTop);
+        }
+        window.addEventListener('scroll', function () {
+            if (ticking) return;
+            ticking = true;
+            window.requestAnimationFrame(function () { ticking = false; update(); });
+        }, { passive: true });
+        window.addEventListener('resize', function () {
+            window.requestAnimationFrame(measure);
+        }, { passive: true });
+        if (mq.addEventListener) { mq.addEventListener('change', measure); }
+        measure();
+    })();
+    </script>
+    
+        
+        <div class="affiliate-recommendations tg-product-picks" id="tg-gear" data-slot="product_picks"><style>.tg-product-picks{scroll-margin-top:110px}.tg-product-picks ul.tg-partner-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:.6rem;list-style:none;padding:0;margin:0 0 .6rem}.tg-product-picks a.tg-partner-link{display:flex;align-items:center;gap:.55rem;border:1px solid rgba(127,127,127,.35);border-radius:10px;padding:.6rem .75rem;text-decoration:none;font-weight:600;font-size:.86rem;line-height:1.3;transition:border-color .15s,transform .15s}.tg-product-picks a.tg-partner-link:hover{border-color:rgba(127,127,127,.75);transform:translateY(-1px)}.tg-product-picks .tg-pick-arrow{margin-left:auto;flex:0 0 auto;opacity:.55}</style><h3 class="tg-partner-slot-label">Vibration screening kit</h3><p style="font-size:0.85rem;margin:0 0 0.5rem;">Portable condition-monitoring tools for vibration severity checks:</p><p class="affiliate-disclosure">As an Amazon Associate, ToolGrit earns from qualifying purchases, at no extra cost to you. These are hand-picked suggestions; calculator results are not influenced by commissions or referral relationships.</p><ul class="tg-partner-list"><li><a class="tg-partner-link" href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=portable-vibration-meter-iso-10816" target="_blank" rel="sponsored nofollow noopener" data-search="portable vibration meter ISO 10816" data-partner-id="amazon_industrial" data-affiliate-item="portable-vibration-meter-iso-10816" data-link-type="amazon_search"><span>Portable vibration meter</span><span class="tg-pick-arrow" aria-hidden="true">&rarr;</span></a></li><li><a class="tg-partner-link" href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=magnetic-accelerometer-vibration-sensor" target="_blank" rel="sponsored nofollow noopener" data-search="magnetic accelerometer vibration sensor" data-partner-id="amazon_industrial" data-affiliate-item="magnetic-accelerometer-vibration-sensor" data-link-type="amazon_search"><span>Magnetic accelerometer</span><span class="tg-pick-arrow" aria-hidden="true">&rarr;</span></a></li><li><a class="tg-partner-link" href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=steelman-mechanics-stethoscope" target="_blank" rel="sponsored nofollow noopener" data-search="Steelman mechanics stethoscope" data-partner-id="amazon_industrial" data-affiliate-item="steelman-mechanics-stethoscope" data-link-type="amazon_search"><span>Steelman mechanics stethoscope</span><span class="tg-pick-arrow" aria-hidden="true">&rarr;</span></a></li><li><a class="tg-partner-link" href="/go/amazon_industrial?src=vibration-severity-checker&amp;item=fluke-62-max-infrared-thermometer" target="_blank" rel="sponsored nofollow noopener" data-search="Fluke 62 MAX+ infrared thermometer" data-partner-id="amazon_industrial" data-affiliate-item="fluke-62-max-infrared-thermometer" data-link-type="amazon_search"><span>Fluke 62 MAX+ IR thermometer</span><span class="tg-pick-arrow" aria-hidden="true">&rarr;</span></a></li></ul></div>
+<script>(function(){var s=document.querySelector('.tg-product-picks');if(!s)return;if(typeof gtag==='function'){gtag('event','affiliate_impression',{tool_slug:'vibration-severity-checker',slot:'product_picks',impression_basis:'rendered',measurement_version:'2'});}var sent=false;function viewable(){if(sent)return;sent=true;if(typeof gtag==='function'){gtag('event','affiliate_viewable_impression',{tool_slug:'vibration-severity-checker',slot:'product_picks',impression_basis:'viewable_25pct',measurement_version:'2'});}}if('IntersectionObserver'in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting&&e.intersectionRatio>=.25;})){viewable();io.disconnect();}},{threshold:[.25]});io.observe(s);}else{viewable();}s.querySelectorAll('a.tg-partner-link').forEach(function(a){a.addEventListener('click',function(){if(typeof gtag==='function'){var legacyItem=a.getAttribute('data-asin')||a.getAttribute('data-search')||a.getAttribute('data-kctool')||a.getAttribute('data-partner');var affiliateItem=a.getAttribute('data-affiliate-item')||legacyItem;gtag('event','affiliate_click',{tool_slug:'vibration-severity-checker',slot:'product_picks',item:legacyItem,affiliate_item:affiliateItem,partner_id:a.getAttribute('data-partner-id'),link_type:a.getAttribute('data-link-type'),measurement_version:'2'});}});});})();</script>
+    </div>
+</section>
+
+<!-- Tool SEO Content Sections -->
+<section class="tool-content spec-doc">
+    <div class="container">
+
+                <div class="tool-intro spec-doc-intro">
+            <p class="tool-description">Check vibration severity for rotating machinery against the widely used legacy ISO 10816-1 classification zones. Enter vibration velocity in mm/s or in/s (RMS, peak, or peak-to-peak with a disclosed sinusoidal conversion) and select the machine class (Class I-IV by power and foundation) to get a severity screen from Zone A (new machine condition) through Zone D (damage may be occurring). Includes the Class I-IV zone boundary reference table, a common fault-frequency diagnostic prompt, and measurement guidelines. ISO 10816-1 has been replaced by the ISO 20816 series; treat zone results as a screening guideline, not an acceptance limit, alarm/trip setpoint, reliability verdict, or operating decision.</p>
+
+                        <div class="tool-pro-tip">
+                <strong>Pro Tip:</strong>
+                Overall vibration level tells you severity, but frequency analysis tells you the cause. A machine at 0.3 in/s peak could have imbalance (1&times; RPM), misalignment (2&times; RPM), bearing defects (BPFO/BPFI), or looseness (sub-harmonics). Always pair severity checks with spectrum analysis. If overall vibration doubles, you have already lost 75% of remaining bearing life - do not wait for the next scheduled outage to investigate.            </div>
+            
+                                    <div class="tool-crosslink spec-crosslink">
+                <p>Check coupling alignment as a vibration root cause</p>
+                                <a href="/tools/coupling-alignment-calculator" class="btn btn-outline">Coupling Alignment Calculator &rarr;</a>
+            </div>
+                        <div class="tool-crosslink spec-crosslink">
+                <p>Review bearing relubrication intervals</p>
+                                <a href="/tools/lube-interval-calculator" class="btn btn-outline">Lube Interval Calculator &rarr;</a>
+            </div>
+                        <div class="tool-crosslink spec-crosslink">
+                <p>Estimate remaining bearing life</p>
+                                <a href="/tools/bearing-life-calculator" class="btn btn-outline">Bearing Life Calculator &rarr;</a>
+            </div>
+                        <div class="tool-crosslink spec-crosslink">
+                <p>Read the vibration analysis basics guide</p>
+                                <a href="/guides/vibration-analysis-basics" class="btn btn-outline">Vibration Analysis Basics &rarr;</a>
+            </div>
+                                </div>
+
+                        <div class="tool-section spec-doc-section" id="how-it-works">
+            <h2 class="spec-doc-h2">How It Works</h2>
+            <ol class="tool-steps">
+                                <li class="tool-step">
+                    <div class="tool-step-content">
+                        <h4>Select Machine Class</h4>
+                        <p>Choose the legacy ISO 10816-1 machine classification: Class I (small machines up to 15 kW), Class II (medium machines 15-75 kW), Class III (large machines over 75 kW on rigid foundations), or Class IV (large machines on flexible foundations). Different classes have different severity thresholds.</p>
+                    </div>
+                </li>
+                                <li class="tool-step">
+                    <div class="tool-step-content">
+                        <h4>Enter Vibration Reading</h4>
+                        <p>Input the overall vibration velocity value from your analyzer or portable meter in mm/s or in/s, and tell the tool whether the reading is RMS, peak, or peak-to-peak. Peak readings are converted to RMS using a disclosed sinusoidal assumption; direct RMS measurement is recommended.</p>
+                    </div>
+                </li>
+                                <li class="tool-step">
+                    <div class="tool-step-content">
+                        <h4>Review Severity Calculator</h4>
+                        <p>See the legacy zone classification: Zone A (new/reconditioned baseline), Zone B (legacy long-term-operation screen), Zone C (investigation prompt), or Zone D (urgent review prompt). Each zone shows the velocity ranges for your machine class.</p>
+                    </div>
+                </li>
+                                <li class="tool-step">
+                    <div class="tool-step-content">
+                        <h4>Reconcile Before Setpoint Decisions</h4>
+                        <p>Zone boundaries are general screening guidelines, not alarm/trip setpoints. Reconcile the result with the applicable current ISO 20816 machine-specific part, manufacturer acceptance limits, and your facility monitoring program before programming setpoints or making operating decisions.</p>
+                    </div>
+                </li>
+                            </ol>
+        </div>
+        
+                        <div class="tool-section spec-doc-section">
+            <h2 class="spec-doc-h2">Built For</h2>
+            <ul class="tool-uses">
+                                <li>Vibration analysts performing route-based data collection on plant rotating equipment</li>
+                                <li>Maintenance planners using severity trends as review prompts before scheduling maintenance work</li>
+                                <li>Millwrights screening vibration after motor, pump, or fan installations before OEM or contract acceptance checks</li>
+                                <li>Reliability engineers using the zone table as a starting reference before qualified program-specific limit review</li>
+                                <li>Plant operators performing daily walk-around vibration checks with handheld meters</li>
+                                <li>Commissioning technicians screening readings before formal acceptance against contractual vibration limits</li>
+                            </ul>
+        </div>
+        
+                        <div class="tool-section spec-doc-section">
+            <h2 class="spec-doc-h2">Features & Capabilities</h2>
+                        <h3>Legacy ISO 10816-1 Zone Calculator</h3>
+            <p>Classifies vibration into Zones A through D using the widely circulated legacy ISO 10816-1 Class I-IV guideline table, covering rigid and flexible foundation classes by power range. The tool discloses that ISO 10816-1 has been withdrawn and replaced by the ISO 20816 series.</p>
+                                    <h3>Multi-Unit, Multi-Measurement Input</h3>
+            <p>Accepts vibration velocity in mm/s or in/s, entered as RMS, peak, or peak-to-peak. Peak values are converted to RMS via the sinusoidal assumption (peak / sqrt(2)) with an explicit warning that the conversion is unreliable for real broadband machinery vibration.</p>
+                                    <h3>Source Boundary Disclosure</h3>
+            <p>Every result carries the source boundary: zone values are screening guidelines, not manufacturer acceptance limits, commissioning limits, or alarm/trip setpoints, and the applicable current standard may use a different scheme with different boundaries.</p>
+                                    <h3>Zone Boundary Reference Table</h3>
+            <p>Shows the full legacy Class I-IV boundary table (mm/s RMS) on screen and in the PDF report so the reading can be compared across classes and re-checked by a reviewer.</p>
+                                    <h3>Diagnostic Frequency Reference</h3>
+            <p>Quick-reference table of common vibration fault frequencies: 1&times; RPM (imbalance), 2&times; RPM (misalignment), bearing defect frequencies (BPFO, BPFI, BSF, FTF), gear mesh, and vane/blade pass frequencies to guide follow-up analysis.</p>
+                                </div>
+        
+                        <div class="tool-section spec-doc-section">
+            <h2 class="spec-doc-h2">Comparison</h2>
+            <div class="tool-table-wrap">
+                <table class="tool-table">
+                    <thead>
+                        <tr>
+                                                        <th scope="col">ISO Zone</th>
+                                                        <th scope="col">Class I (mm/s)</th>
+                                                        <th scope="col">Class II (mm/s)</th>
+                                                        <th scope="col">Class III (mm/s)</th>
+                                                        <th scope="col">Class IV (mm/s)</th>
+                                                        <th scope="col">Condition</th>
+                                                    </tr>
+                    </thead>
+                    <tbody>
+                                                <tr>
+                                                        <td>Zone A</td>
+                                                        <td>0 - 0.71</td>
+                                                        <td>0 - 1.12</td>
+                                                        <td>0 - 1.8</td>
+                                                        <td>0 - 2.8</td>
+                                                        <td>New machine baseline</td>
+                                                    </tr>
+                                                <tr>
+                                                        <td>Zone B</td>
+                                                        <td>0.71 - 1.8</td>
+                                                        <td>1.12 - 2.8</td>
+                                                        <td>1.8 - 4.5</td>
+                                                        <td>2.8 - 7.1</td>
+                                                        <td>Acceptable long-term</td>
+                                                    </tr>
+                                                <tr>
+                                                        <td>Zone C</td>
+                                                        <td>1.8 - 4.5</td>
+                                                        <td>2.8 - 7.1</td>
+                                                        <td>4.5 - 11.2</td>
+                                                        <td>7.1 - 18</td>
+                                                        <td>Investigate / short-term</td>
+                                                    </tr>
+                                                <tr>
+                                                        <td>Zone D</td>
+                                                        <td>&gt; 4.5</td>
+                                                        <td>&gt; 7.1</td>
+                                                        <td>&gt; 11.2</td>
+                                                        <td>&gt; 18</td>
+                                                        <td>Damage occurring</td>
+                                                    </tr>
+                                            </tbody>
+                </table>
+            </div>
+        </div>
+        
+                        <div class="tool-section spec-doc-section">
+            <h2 class="spec-doc-h2">Assumptions</h2>
+            <ul class="tool-uses spec-list">
+                                <li>Vibration measurements are taken at the bearing housing in the direction of highest amplitude.</li>
+                                <li>Machine is operating at steady-state conditions (not during startup, shutdown, or transients).</li>
+                                <li>Measurement instrument is calibrated and has adequate frequency range for the machine speed.</li>
+                                <li>Legacy ISO 10816-1 machine class is correctly selected for the equipment type and mounting.</li>
+                                <li>Velocity readings are broadband RMS values measured in the 10-1000 Hz frequency range.</li>
+                            </ul>
+        </div>
+        
+                        <div class="tool-section spec-doc-section">
+            <h2 class="spec-doc-h2">Limitations</h2>
+            <ul class="tool-uses spec-list">
+                                <li>Does not perform spectral analysis or identify specific fault frequencies (bearing, gear mesh, imbalance).</li>
+                                <li>Zone thresholds are general guidelines and may not apply to all machine configurations.</li>
+                                <li>Low-speed machines (below 120 RPM) may require displacement-based criteria instead of velocity.</li>
+                                <li>Does not account for structural resonance, foundation flexibility, or piping strain effects.</li>
+                                <li>Cannot replace trained vibration analyst interpretation for root cause diagnosis.</li>
+                            </ul>
+        </div>
+        
+                        <div class="tool-section spec-doc-section">
+            <h2 class="spec-doc-h2">References</h2>
+            <ol class="spec-refs">
+                                                    <li><span class="spec-ref-text">ISO 10816-1:1995 (withdrawn) - Mechanical Vibration, Evaluation of Machine Vibration by Measurements on Non-Rotating Parts, Part 1 General Guidelines (basis of the legacy Class I-IV zone table).</span></li>
+                                                                    <li><span class="spec-ref-text">ISO 10816-3 - Mechanical Vibration, Evaluation of Machine Vibration by Measurements on Non-Rotating Parts.</span></li>
+                                                                    <li><span class="spec-ref-text">ISO 20816-1 - Mechanical Vibration, Measurement and Evaluation of Machine Vibration (general guidelines).</span></li>
+                                                                    <li><span class="spec-ref-text">ISO 2954 - Mechanical Vibration of Rotating and Reciprocating Machinery, Requirements for Instruments.</span></li>
+                                                                    <li><span class="spec-ref-text">Vibration Institute Category I-IV analyst training body of knowledge.</span></li>
+                                            </ol>
+        </div>
+        
+                        <div class="tool-section spec-doc-section">
+            <h2 class="spec-doc-h2">Frequently Asked Questions</h2>
+            <div class="tool-faq spec-faq">
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-0" aria-expanded="false" aria-controls="faq-a-0">What is ISO 10816 and how is it used for vibration monitoring?</button>
+                    <div class="tool-faq-a" id="faq-a-0" role="region" aria-labelledby="faq-q-0">ISO 10816 is a legacy international standard family for evaluating machine vibration by measurements on non-rotating parts (bearing housings, structural supports). The app carries a widely circulated ISO 10816-1 Class I-IV guideline zone table for broadband velocity screening. ISO 10816-1 has been withdrawn and replaced by the ISO 20816 series, and alarm/trip limits must come from the applicable machine-specific standard, OEM limits, risk policy, and qualified analyst review.</div>
+                </div>
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-1" aria-expanded="false" aria-controls="faq-a-1">What is the difference between vibration velocity, displacement, and acceleration?</button>
+                    <div class="tool-faq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1">Displacement (mils or micrometers) measures how far the surface moves and is most useful for low-frequency vibration below 600 CPM. Velocity (in/s or mm/s) measures how fast the surface moves and is the standard measurement for general machinery vibration between 600 and 60,000 CPM because it correlates well with vibration severity across a broad frequency range. Acceleration (g) measures force and is best for high-frequency vibration above 60,000 CPM, particularly bearing defects and gear mesh.</div>
+                </div>
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-2" aria-expanded="false" aria-controls="faq-a-2">What vibration level is acceptable for a standard industrial motor?</button>
+                    <div class="tool-faq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2">The legacy Class II table places 2.8 mm/s RMS at the Zone B/C boundary and 7.1 mm/s RMS at the Zone C/D boundary, but those are screening rows, not a motor acceptance limit. Actual acceptability depends on the motor, driven equipment, bearings, foundation, speed, measurement location, applicable ISO 20816 part, OEM limits, commissioning contract, and qualified vibration analyst review.</div>
+                </div>
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-3" aria-expanded="false" aria-controls="faq-a-3">How often should I take vibration readings on rotating equipment?</button>
+                    <div class="tool-faq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3">Industry best practice is monthly readings for most process-critical rotating equipment. Equipment showing stable Zone A/B vibration can be extended to bi-monthly or quarterly. Any machine in Zone C should be monitored weekly or bi-weekly to track the rate of change. Zone D equipment needs continuous online monitoring or daily manual checks until corrective action is taken. NEMA MG-1 and API 610/541 provide additional guidance for specific equipment types.</div>
+                </div>
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-4" aria-expanded="false" aria-controls="faq-a-4">What causes 1X RPM vibration in rotating machinery?</button>
+                    <div class="tool-faq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4">Vibration at 1&times; running speed is predominantly caused by mass imbalance - uneven weight distribution around the axis of rotation. Other 1&times; causes include bent shafts, eccentric rotors, and thermal bowing. Imbalance produces a sinusoidal vibration at exactly 1&times; RPM with relatively stable amplitude. If the 1&times; amplitude changes with temperature, suspect thermal bow. If it changes with load, suspect eccentricity. Field balancing typically reduces 1&times; vibration by 70-90% in a single correction.</div>
+                </div>
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-5" aria-expanded="false" aria-controls="faq-a-5">What does 2X RPM vibration indicate?</button>
+                    <div class="tool-faq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5">Strong vibration at 2&times; running speed is the classic signature of shaft misalignment, both angular and offset. Misalignment forces the shaft coupling to flex twice per revolution, producing a dominant 2&times; component. Other causes of 2&times; vibration include cracked shafts, stiffness asymmetry, and looseness. When the 2&times; amplitude exceeds 50% of the 1&times; amplitude, misalignment is the primary suspect. Verify with coupling alignment measurements using dial indicators or laser alignment tools.</div>
+                </div>
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-6" aria-expanded="false" aria-controls="faq-a-6">How do I convert between in/s peak and mm/s RMS?</button>
+                    <div class="tool-faq-a" id="faq-a-6" role="region" aria-labelledby="faq-q-6">For a sinusoidal vibration signal: mm/s RMS = in/s peak &times; 25.4 &divide; 1.414 = in/s peak &times; 17.96. So 0.3 in/s peak equals approximately 5.4 mm/s RMS. Real machine vibration is not purely sinusoidal, so this conversion is approximate. For broadband vibration with multiple frequency components, the actual RMS-to-peak ratio can range from 1.4 to 4.0 or higher. When in doubt, set your analyzer to measure directly in the unit your severity standard uses.</div>
+                </div>
+                                <div class="tool-faq-item">
+                    <button class="tool-faq-q" id="faq-q-7" aria-expanded="false" aria-controls="faq-a-7">What is the difference between ISO 10816 and ISO 20816?</button>
+                    <div class="tool-faq-a" id="faq-a-7" role="region" aria-labelledby="faq-q-7">ISO 20816 is the replacement series for ISO 10816. Current use should start with the machine-specific ISO 20816 part and OEM/contract limits, not this legacy Class I-IV table. The app keeps the old table only as a disclosed screening reference because it remains widely circulated in maintenance discussions.</div>
+                </div>
+                            </div>
+        </div>
+        
+                        <div class="tool-disclaimer spec-note">
+            <strong>Disclaimer:</strong> This tool provides a legacy ISO 10816-1 zone screening reference. Actual acceptable vibration levels depend on machine type, bearing design, foundation, speed, measurement quality, operating conditions, the applicable ISO 20816 part, manufacturer limits, and facility maintenance policy. Vibration analysis requires trained personnel for diagnosis and operating decisions. ToolGrit does not provide predictive maintenance, alarm/trip setpoints, or reliability engineering services.        </div>
+        
+    </div>
+</section>
+
+<!-- Related Guides (reverse lookup from guide registry) -->
+<section class="section spec-related-section">
+    <div class="container">
+        <h3 class="spec-related-heading">Guides for this job</h3>
+        <div class="tool-grid spec-related-grid">
+                        <div class="guide-card spec-related-card" data-category="shops">
+                <span class="tool-card-badge badge-shops">Shops &amp; Outbuildings</span>
+                <h3>Vibration Analysis Basics: ISO 10816, Severity Zones &amp; Machine Classes</h3>
+                <p>Introduction to machine vibration analysis. ISO 10816 severity classification, velocity vs displacement vs acceleration, machine groups, and when to act on vibration readings.</p>
+                <div class="tool-card-footer">
+                    <a href="/guides/vibration-analysis-basics" class="tool-card-link" aria-label="Read Vibration Analysis Basics: ISO 10816, Severity Zones &amp; Machine Classes">
+                        Read Guide <span class="arrow">&rarr;</span>
+                    </a>
+                </div>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- Related Tools -->
+<section class="section section-alt spec-related-section">
+    <div class="container">
+        <h3 class="spec-related-heading">More Shops &amp; Outbuildings tools</h3>
+        <div class="tool-grid spec-related-grid">
+                        <div class="tool-card spec-related-card" data-category="shops">
+                <div class="tool-card-header">
+                    <span class="tool-card-badge badge-shops">Shops &amp; Outbuildings</span>
+                                        <span class="tool-card-status status-live">Live</span>
+                                    </div>
+                <h3>Shop Heater BTU Sizing Calculator</h3>
+                <p>Calculate the exact BTU output your shop or garage heater needs. Factors in wall R-values, ceiling insulation, slab edge loss, overhead door infiltration, and air changes per hour to size propane, natural gas, and electric heaters correctly.</p>
+                <div class="tool-card-footer">
+                                        <a href="/tools/shop-heater-btu-calculator" class="tool-card-link" aria-label="Launch Shop Heater BTU Sizing Calculator">
+                        Launch Tool <span class="arrow">&rarr;</span>
+                    </a>
+                                    </div>
+            </div>
+                        <div class="tool-card spec-related-card" data-category="shops">
+                <div class="tool-card-header">
+                    <span class="tool-card-badge badge-shops">Shops &amp; Outbuildings</span>
+                                        <span class="tool-card-status status-live">Live</span>
+                                    </div>
+                <h3>Overhead Door Infiltration Loss Calculator</h3>
+                <p>Calculate heat loss through overhead doors in shops, garages, and warehouses. Compares open-door vs closed-door losses, seal condition impact, and annual cost of infiltration with payback on door seals and high-speed doors.</p>
+                <div class="tool-card-footer">
+                                        <a href="/tools/overhead-door-infiltration-calculator" class="tool-card-link" aria-label="Launch Overhead Door Infiltration Loss Calculator">
+                        Launch Tool <span class="arrow">&rarr;</span>
+                    </a>
+                                    </div>
+            </div>
+                        <div class="tool-card spec-related-card" data-category="shops">
+                <div class="tool-card-header">
+                    <span class="tool-card-badge badge-shops">Shops &amp; Outbuildings</span>
+                                        <span class="tool-card-status status-live">Live</span>
+                                    </div>
+                <h3>Long-Run Voltage Drop Calculator</h3>
+                <p>Calculate voltage drop for long wire runs to detached shops, barns, garages, and outbuildings. Compares copper vs aluminum, shows motor starting voltage impact, and recommends the right wire size for your distance and load.</p>
+                <div class="tool-card-footer">
+                                        <a href="/tools/outbuilding-voltage-drop-calculator" class="tool-card-link" aria-label="Launch Long-Run Voltage Drop Calculator">
+                        Launch Tool <span class="arrow">&rarr;</span>
+                    </a>
+                                    </div>
+            </div>
+                    </div>
+    </div>
+</section>
+
+<!-- GA event bridge (listens for postMessage from the tool iframe) -->
+<script>
+(function() {
+    var iframe = document.getElementById('toolIframe');
+    var toolSlug = 'vibration-severity-checker';
+    // Whitelist of events the iframe is allowed to forward to GA.
+    var ALLOWED = {
+        calculation_completed: 1, affiliate_impression: 1, affiliate_click: 1,
+        pdf_requested: 1, pdf_exported: 1, pro_clicked: 1,
+        lead_started: 1, lead_submitted: 1
+    };
+    window.addEventListener('message', function(e) {
+        if (!e.data) return;
+        // Only accept messages from our own tool iframe.
+        if (iframe && e.source !== iframe.contentWindow) return;
+
+        // Back-compat: legacy tg_export_event { exportType: 'pdf' | 'csv' }
+        if (e.data.type === 'tg_export_event') {
+            var t = e.data.exportType;
+            if (t !== 'pdf' && t !== 'csv') return;
+            if (typeof gtag === 'function') {
+                gtag('event', 'export_' + t, { tool_slug: toolSlug, export_type: t });
+            }
+            // T-19: first-party export counter (log-export.php). Deliberately
+            // not gated on gtag — it exists to count what ad-blockers hide.
+            if (navigator.sendBeacon) {
+                var fd = new FormData();
+                fd.append('slug', toolSlug);
+                fd.append('type', t);
+                navigator.sendBeacon('/log-export.php', fd);
+            }
+            return;
+        }
+
+        // Generalized bridge: tg_ga_event { event: '...', params: {...} }
+        if (e.data.type === 'tg_ga_event') {
+            var name = e.data.event;
+            if (!name || !ALLOWED[name]) return;
+            if (typeof gtag === 'function') {
+                var params = (e.data.params && typeof e.data.params === 'object') ? e.data.params : {};
+                params.tool_slug = toolSlug;
+                gtag('event', name, params);
+            }
+            return;
+        }
+    });
+})();
+</script>
+
+<!-- Tool Actions: Browser Bookmark + My Tools -->
+<style>
+.tg-tool-actions {
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
+    position: relative;
+}
+.tg-icon-btn {
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.5rem;
+    border: 1px solid var(--color-border, #333);
+    background: transparent;
+    color: var(--color-text-muted, #999);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    padding: 0;
+}
+.tg-icon-btn:hover,
+.tg-icon-btn:focus-visible {
+    border-color: var(--color-accent, #FB8500);
+    color: var(--color-accent, #FB8500);
+    outline: none;
+}
+.tg-icon-btn.saved {
+    border-color: var(--color-accent, #FB8500);
+    color: var(--color-accent, #FB8500);
+}
+.tg-icon-btn.saved svg {
+    fill: var(--color-accent, #FB8500);
+    stroke: var(--color-accent, #FB8500);
+}
+.tg-popover {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    background: var(--color-surface, #1a1a1a);
+    border: 1px solid var(--color-accent, #FB8500);
+    border-radius: 0.5rem;
+    padding: 0.6rem 0.85rem;
+    font-size: 0.8rem;
+    line-height: 1.4;
+    color: var(--color-text, #eee);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    z-index: 1000;
+    max-width: 280px;
+    opacity: 0;
+    transform: translateY(-4px);
+    pointer-events: none;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.tg-popover.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+.tg-popover a {
+    color: var(--color-accent, #FB8500);
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+}
+.tg-popover a:hover { text-decoration: underline; }
+.tg-popover kbd {
+    display: inline-block;
+    padding: 0.1rem 0.35rem;
+    border: 1px solid var(--color-border, #555);
+    border-radius: 0.25rem;
+    background: rgba(255,255,255,0.06);
+    font-family: ui-monospace, SFMono-Regular, monospace;
+    font-size: 0.75rem;
+    margin: 0 0.05rem;
+}
+[data-theme="light"] .tg-popover kbd {
+    background: rgba(0,0,0,0.04);
+}
+</style>
+<script>
+(function() {
+    var actions = document.querySelector('.tg-tool-actions');
+    var bookmarkBtn = document.getElementById('bookmarkBrowserBtn');
+    var myToolsBtn = document.getElementById('myToolsBtn');
+    if (!actions || !bookmarkBtn || !myToolsBtn) return;
+
+    var slug = myToolsBtn.getAttribute('data-slug');
+    var STORAGE_KEY = 'tg-bookmarks';
+    var ua = (navigator.userAgent || '') + ' ' + (navigator.platform || '');
+    var isMac = /Mac|iPhone|iPad|iPod/i.test(ua);
+    var shortcutText = isMac ? 'Cmd+D' : 'Ctrl+D';
+    var shortcutHTML = isMac ? '<kbd>Cmd</kbd>+<kbd>D</kbd>' : '<kbd>Ctrl</kbd>+<kbd>D</kbd>';
+
+    bookmarkBtn.setAttribute('title', 'Press ' + shortcutText + ' to bookmark this page in your browser');
+
+    function getBookmarks() {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || []; }
+        catch(e) { return []; }
+    }
+    function saveBookmarks(arr) {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(arr)); } catch(e) {}
+    }
+    function isSaved() {
+        return getBookmarks().indexOf(slug) !== -1;
+    }
+    function updateMyToolsUI() {
+        if (isSaved()) {
+            myToolsBtn.classList.add('saved');
+            myToolsBtn.setAttribute('title', 'Remove from My Tools list');
+        } else {
+            myToolsBtn.classList.remove('saved');
+            myToolsBtn.setAttribute('title', 'Save to My Tools list (find it on the Tools page)');
+        }
+    }
+
+    var activePopover = null;
+    var popoverTimer = null;
+    function hidePopover() {
+        if (activePopover) {
+            activePopover.classList.remove('visible');
+            var node = activePopover;
+            activePopover = null;
+            setTimeout(function() { if (node && node.parentNode) node.parentNode.removeChild(node); }, 200);
+        }
+        if (popoverTimer) { clearTimeout(popoverTimer); popoverTimer = null; }
+    }
+    function showPopover(html) {
+        hidePopover();
+        var pop = document.createElement('div');
+        pop.className = 'tg-popover';
+        pop.setAttribute('role', 'status');
+        pop.innerHTML = html;
+        actions.appendChild(pop);
+        requestAnimationFrame(function() { pop.classList.add('visible'); });
+        activePopover = pop;
+        popoverTimer = setTimeout(hidePopover, 5000);
+    }
+    document.addEventListener('click', function(e) {
+        if (!activePopover) return;
+        if (e.target.closest && e.target.closest('.tg-tool-actions')) return;
+        hidePopover();
+    });
+
+    bookmarkBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        showPopover('Press ' + shortcutHTML + ' to bookmark this page in your browser.');
+    });
+
+    myToolsBtn.addEventListener('click', function(e) {
+        e.stopPropagation();
+        var bm = getBookmarks();
+        var idx = bm.indexOf(slug);
+        if (idx !== -1) {
+            bm.splice(idx, 1);
+            saveBookmarks(bm);
+            updateMyToolsUI();
+            showPopover('Removed from your <strong>My Tools</strong> list.');
+        } else {
+            bm.push(slug);
+            saveBookmarks(bm);
+            updateMyToolsUI();
+            if (typeof gtag === 'function') {
+                gtag('event', 'bookmark_tool', { tool_slug: slug });
+            }
+            showPopover('Saved to <strong>My Tools</strong>. <a href="/tools/">View list -></a>');
+        }
+    });
+
+    updateMyToolsUI();
+})();
+</script>
+
+        </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-brand">
+                    <a href="/" class="footer-logo-link">
+                        <img src="/assets/Logos/logo-light-180.webp"
+                             srcset="/assets/Logos/logo-light-180.webp 180w, /assets/Logos/logo-light-480.webp 1999w"
+                             sizes="87px"
+                             alt="ToolGrit" class="footer-logo-img" width="180" height="83">
+                    </a>
+                    <p class="footer-tagline">Practical Tools. Rugged Solutions. Built for Results.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <nav class="footer-links" aria-label="Quick links">
+                    <p class="footer-heading">Quick Links</p>
+                    <ul>
+                        <li><a href="/tools">Tools & Calculators</a></li>
+                        <li><a href="/guides">Guides & How-To</a></li>
+                        <li><a href="/pro">ToolGrit Pro</a></li>
+                        <li><a href="/about">About ToolGrit</a></li>
+                        <li><a href="/contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Tool Categories -->
+                <nav class="footer-links" aria-label="Tool categories">
+                    <p class="footer-heading">Categories</p>
+                                        <div style="display: flex; gap: 1.5rem;">
+                        <ul style="margin: 0; padding: 0;">
+                                                        <li><a href="/tools?category=shops">Shops &amp; Outbuildings</a></li>
+                                                        <li><a href="/tools?category=industrial">Industrial</a></li>
+                                                        <li><a href="/tools?category=electrical">Electrical</a></li>
+                                                        <li><a href="/tools?category=safety">Safety</a></li>
+                                                        <li><a href="/tools?category=productivity">Productivity</a></li>
+                                                        <li><a href="/tools?category=machinist">Machinist</a></li>
+                                                        <li><a href="/tools?category=hvac">HVAC</a></li>
+                                                        <li><a href="/tools?category=emissions">Emissions</a></li>
+                                                        <li><a href="/tools?category=municipal">Municipal</a></li>
+                                                        <li><a href="/tools?category=geology">Geology &amp; Drilling</a></li>
+                                                        <li><a href="/tools?category=agriculture">Agriculture</a></li>
+                                                    </ul>
+                        <ul style="margin: 0; padding: 0;">
+                                                        <li><a href="/tools?category=hauling">Hauling</a></li>
+                                                        <li><a href="/tools?category=residential">Residential</a></li>
+                                                        <li><a href="/tools?category=solar">Solar &amp; Renewables</a></li>
+                                                        <li><a href="/tools?category=structural">Structural</a></li>
+                                                        <li><a href="/tools?category=foodservice">Foodservice</a></li>
+                                                        <li><a href="/tools?category=hardscaping">Hardscaping</a></li>
+                                                        <li><a href="/tools?category=marine">Marine</a></li>
+                                                        <li><a href="/tools?category=arboriculture">Arboriculture</a></li>
+                                                        <li><a href="/tools?category=events">Live Events</a></li>
+                                                        <li><a href="/tools?category=woodworking">Woodworking</a></li>
+                                                    </ul>
+                    </div>
+                </nav>
+
+                <!-- Legal & Social -->
+                <nav class="footer-links" aria-label="Legal">
+                    <p class="footer-heading">Legal</p>
+                    <ul>
+                        <li><a href="/privacy">Privacy Policy</a></li>
+                        <li><a href="/terms">Terms of Service</a></li>
+                        <li><a href="/refunds">Refund Policy</a></li>
+                        <li><a href="/affiliate-disclosure">Affiliate Disclosure</a></li>
+                    </ul>
+                                        <div class="footer-social">
+                        <a href="https://www.facebook.com/profile.php?id=61579724470877" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                    </div>
+                                    </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ToolGrit. All tools run locally in your browser.</p>
+                <p style="font-size: var(--font-size-sm); opacity: 0.75; margin-top: 0.25rem;">ToolGrit participates in affiliate advertising programs. Some links on this site may earn a commission at no cost to you.</p>
+                <p class="footer-credit">Built and Powered by <a href="https://www.dirtriverdesign.com" target="_blank" rel="noopener noreferrer">Dirt River Design</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+    <script src="/js/main.js" defer></script>
+</body>
+</html>

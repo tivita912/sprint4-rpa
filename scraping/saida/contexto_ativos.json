@@ -1,0 +1,53 @@
+{
+  "gerado_em": "2026-08-29T22:20:52",
+  "ativos": {
+    "MOTOR-001": {
+      "isolamento_letra": "F",
+      "temp_limite_classe_c": 155.0,
+      "isolamento_materiais": "Class 130 materials with binders stable at the higher temperature, or other materials with usable lifetime at this temperature",
+      "ip_solidos": "5: Dust protected - Ingress of dust is not entirely prevented, but it must not enter in sufficient quantity to interfere with the safe operation of the equipment.",
+      "ip_liquidos": "5: Water jets - Water projected by a nozzle ( 6.3 mm (0.25 in) ) against enclosure from any direction shall have no harmful effects.",
+      "polos": 4,
+      "ie3_potencia_ref_kw": 3.7,
+      "ie3_rendimento_min_pct": 89.5,
+      "rendimento_placa_pct": 87.5,
+      "atende_ie3": "nao",
+      "iso10816_classe": "I",
+      "vib_zona_a_max": 0.71,
+      "vib_zona_b_max": 1.8,
+      "vib_zona_c_max": 4.5
+    },
+    "MOTOR-002": {
+      "isolamento_letra": "F",
+      "temp_limite_classe_c": 155.0,
+      "isolamento_materiais": "Class 130 materials with binders stable at the higher temperature, or other materials with usable lifetime at this temperature",
+      "ip_solidos": "5: Dust protected - Ingress of dust is not entirely prevented, but it must not enter in sufficient quantity to interfere with the safe operation of the equipment.",
+      "ip_liquidos": "5: Water jets - Water projected by a nozzle ( 6.3 mm (0.25 in) ) against enclosure from any direction shall have no harmful effects.",
+      "polos": 4,
+      "ie3_potencia_ref_kw": 2.2,
+      "ie3_rendimento_min_pct": 89.5,
+      "rendimento_placa_pct": 86.9,
+      "atende_ie3": "nao",
+      "iso10816_classe": "I",
+      "vib_zona_a_max": 0.71,
+      "vib_zona_b_max": 1.8,
+      "vib_zona_c_max": 4.5
+    },
+    "MOTOR-003": {
+      "isolamento_letra": "F",
+      "temp_limite_classe_c": 155.0,
+      "isolamento_materiais": "Class 130 materials with binders stable at the higher temperature, or other materials with usable lifetime at this temperature",
+      "ip_solidos": "5: Dust protected - Ingress of dust is not entirely prevented, but it must not enter in sufficient quantity to interfere with the safe operation of the equipment.",
+      "ip_liquidos": "5: Water jets - Water projected by a nozzle ( 6.3 mm (0.25 in) ) against enclosure from any direction shall have no harmful effects.",
+      "polos": 4,
+      "ie3_potencia_ref_kw": 2.2,
+      "ie3_rendimento_min_pct": 89.5,
+      "rendimento_placa_pct": 85.5,
+      "atende_ie3": "nao",
+      "iso10816_classe": "I",
+      "vib_zona_a_max": 0.71,
+      "vib_zona_b_max": 1.8,
+      "vib_zona_c_max": 4.5
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "fonte_id": "classes_isolamento",
+  "fonte": "Classes térmicas de isolamento (IEC 60085 / NEMA)",
+  "url": "https://en.wikipedia.org/wiki/Insulation_system",
+  "coletado_em": "2026-08-29T22:23:36",
+  "origem": "web",
+  "registros": 10,
+  "dados": [
+    {
+      "classe_iec": "90",
+      "letra": "Y",
+      "classe_nema": null,
+      "temperatura_max_c": 90.0,
+      "indice_termico": ">90 - 105",
+      "materiais_tipicos": "Unimpregnated paper, silk, cotton, vulcanized natural rubber, thermoplastics that soften above 90 °C"
+    },
+    {
+      "classe_iec": "105",
+      "letra": "A",
+      "classe_nema": "105",
+      "temperatura_max_c": 105.0,
+      "indice_termico": ">105 - 120",
+      "materiais_tipicos": "Organic materials such as cotton , silk , paper , some synthetic fibers"
+    },
+    {
+      "classe_iec": "120",
+      "letra": "E",
+      "classe_nema": null,
+      "temperatura_max_c": 120.0,
+      "indice_termico": ">120 - 130",
+      "materiais_tipicos": "Polyurethane, epoxy resins, polyethylene terephthalate, and other materials that have shown usable lifetime at this temperature"
+    },
+    {
+      "classe_iec": "130",
+      "letra": "B",
+      "classe_nema": "130",
+      "temperatura_max_c": 130.0,
+      "indice_termico": ">130 - 155",
+      "materiais_tipicos": "Inorganic materials such as mica, glass fibers, asbestos , with high-temperature binders, or others with usable lifetime at this temperature"
+    },
+    {
+      "classe_iec": "155",
+      "letra": "F",
+      "classe_nema": "155",
+      "temperatura_max_c": 155.0,
+      "indice_termico": ">155 - 180",
+      "materiais_tipicos": "Class 130 materials with binders stable at the higher temperature, or other materials with usable lifetime at this temperature"
+    },
+    {
+      "classe_iec": "180",
+      "letra": "H",
+      "classe_nema": "180",
+      "temperatura_max_c": 180.0,
+      "indice_termico": ">180 - 200",
+      "materiais_tipicos": "Silicone elastomers, and Class 130 inorganic materials with high-temperature binders, or other materials with usable lifetime at this temperature"
+    },
+    {
+      "classe_iec": "200",
+      "letra": "N",
+      "classe_nema": null,
+      "temperatura_max_c": 200.0,
+      "indice_termico": ">200 - 220",
+      "materiais_tipicos": "As for Class B, and including teflon"
+    },
+    {
+      "classe_iec": "220",
+      "letra": "R",
+      "classe_nema": "220",
+      "temperatura_max_c": 220.0,
+      "indice_termico": ">220 - 250",
+      "materiais_tipicos": "As for IEC class 200"
+    },
+    {
+      "classe_iec": null,
+      "letra": "S",
+      "classe_nema": null,
+      "temperatura_max_c": 240.0,
+      "indice_termico": null,
+      "materiais_tipicos": "Polyimide enamel or Polyimide films"
+    },
+    {
+      "classe_iec": "250",
+      "letra": null,
+      "classe_nema": null,
+      "temperatura_max_c": 250.0,
+      "indice_termico": ">250",
+      "materiais_tipicos": "As for IEC class 200. Further IEC classes designated numerically at 25 °C increments."
+    }
+  ]
+}

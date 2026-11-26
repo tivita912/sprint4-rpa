@@ -1,0 +1,21 @@
+{
+  "tag": "MOTOR-002",
+  "area_id": "ARC",
+  "nome": "Motor do Compressor de Ar 01",
+  "tipo": "Motor de Indução Trifásico",
+  "confianca": 0.93,
+  "placa": {
+    "fabricante": "WEG",
+    "modelo": "W22 IR2",
+    "num_serie": "1090114220",
+    "potencia": "4 cv",
+    "tensao": "220/380 V",
+    "corrente": "11,2 A",
+    "rotacao": "1735 rpm",
+    "frequencia": "60 Hz",
+    "fp": "0,81",
+    "rendimento": "86,9%",
+    "isolamento": "Classe F",
+    "protecao": "ip55"
+  }
+}

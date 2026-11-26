@@ -1,0 +1,48 @@
+# Digital Twin Forzy - execucao reproduzivel (Sprint 4)
+#
+#   docker compose run --rm testes        -> suite de testes automatizados
+#   docker compose run --rm pipeline      -> demo completa de uma vez (scraping offline ate a interface)
+#   docker compose up simulador bot       -> modo continuo, igual ao video (Ctrl+C para parar)
+#
+# data/, logs/ e interface-web/ ficam montados no host: o banco, os logs e o
+# dados.js gerados dentro do container aparecem na pasta do projeto, e a
+# interface pode ser aberta direto no navegador (interface-web/index.html).
+
+x-base: &base
+  build: .
+  image: forzy-digital-twin-rpa
+  volumes:
+    - ./data:/app/data
+    - ./logs:/app/logs
+    - ./interface-web:/app/interface-web
+
+services:
+  testes:
+    <<: *base
+    command: python -m pytest -q
+    volumes: []                    # testes usam pasta temporaria propria, nada e montado
+
+  pipeline:
+    <<: *base
+    command: python executar_pipeline.py --reset --offline
+
+  preparar:
+    <<: *base
+    command: >
+      sh -c "python -m scraping.scraper --offline &&
+             python -m rpa.seed_base --reset &&
+             python -m scraping.enriquecimento"
+
+  simulador:
+    <<: *base
+    command: python -m rpa.simulador_ocorrencias
+    depends_on:
+      preparar:
+        condition: service_completed_successfully
+
+  bot:
+    <<: *base
+    command: python -m rpa.rpa_ocorrencias
+    depends_on:
+      preparar:
+        condition: service_completed_successfully

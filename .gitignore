@@ -1,0 +1,24 @@
+# artefatos gerados em tempo de execução (mesma regra das Sprints 1 e 2)
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# a interface lê este arquivo, gerado por rpa/exportar_estado.py
+interface-web/dados.js
+
+# HTML intermediário do relatório (docs/gerar_pdf.py); o PDF é versionado
+docs/RELATORIO_SPRINT4.html
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# editores
+.vscode/
+.idea/
+
+# testes (Sprint 4)
+.pytest_cache/
