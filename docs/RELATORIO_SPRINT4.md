@@ -1,17 +1,11 @@
 # SPRINT 4 - RPA
 
-**Documentação Final e Consolidação da Solução - Digital Twin Forzy**
-
-**Integrantes:**
-
-- Bruno Lanchariche Fitipaldi Lopes - RM 564129
-- Gustavo Civita Gonçalves - RM 561932
-- Rafael de Paiva Ramos - RM 563978
-- Thiago Santana Danyluk - RM 562286
-
-Repositório final: https://github.com/tivita912/sprint4-rpa
-
-Repositórios das sprints anteriores: [Sprint 1](https://github.com/tivita912/sprint1-rpa), [Sprint 2](https://github.com/tivita912/sprint2-rpa-fiap) e [Sprint 3](https://github.com/tivita912/sprint3-rpa)
+**Integrantes:**  
+Bruno Lanchariche Fitipaldi Lopes - RM 564129  
+Gustavo Civita Gonçalves - RM 561932  
+Rafael de Paiva Ramos - RM 563978  
+Thiago Santana Danyluk - RM 562286
+{: .integrantes }
 
 ## 1. Apresentação
 
@@ -150,39 +144,58 @@ A forma mais curta é `pip install -r requirements.txt` seguido de `python execu
 | Evidência executada | Banco e notebook entregues sem a execução salva | Cópia do banco da execução de evidência e notebook salvo com as saídas de uma execução completa | `docs/evidencias/monitor.db` e `notebooks/digital_twin_colab.ipynb` |
 | Notebook | Clonava o repositório da Sprint 3 | Clona o repositório final, executa os testes e todas as etapas | `notebooks/digital_twin_colab.ipynb` |
 
-**Repositório único.** O código da Sprint 3 já incorporava os módulos das Sprints 1 e 2 (coletor, validação, normalização da placa e cadastro por TAG), mas as entregas estavam espalhadas em três repositórios. Além disso, o feedback da Sprint 2 apontou que nem todas as referências da documentação estavam no projeto: o repositório daquela sprint continha os scripts de RPA, mas não a interface nem a documentação citadas no relatório. O repositório final reúne o código consolidado, os relatórios das três sprints em PDF, as evidências de execução e a documentação desta sprint, e passa a ser o ponto único de consulta da solução.
+### 3.3 Repositório único
 
-**Banco e notebook com a execução salva.** O feedback da Sprint 3 observou que o banco e o notebook foram entregues sem a execução salva, de modo que a evidência do Pilar 2 ficava apenas na captura de tela e no relatório. Na versão final, `docs/evidencias/monitor.db` é a cópia do banco gerado na execução de evidência (3 ativos, 1.044 medições, 42 chaves de contexto, 28 eventos e 6 mudanças de status), acompanhada do CSV de sensores que o alimentou (`docs/evidencias/sensor_raw.csv`) e dos logs dessa mesma execução. O notebook `notebooks/digital_twin_colab.ipynb` está versionado com as saídas de uma execução completa: testes, coleta, contexto técnico, baseline, ciclo de eventos, tabelas do banco, gráficos, log e interface. Assim, o resultado pode ser conferido abrindo os arquivos, sem precisar executar nada. A pasta `data/` continua fora do versionamento, como nas sprints anteriores, para que cada execução parta de um estado limpo.
+O código da Sprint 3 já incorporava os módulos das Sprints 1 e 2 (coletor, validação, normalização da placa e cadastro por TAG), mas as entregas estavam espalhadas em três repositórios. Além disso, o feedback da Sprint 2 apontou que nem todas as referências da documentação estavam no projeto: o repositório daquela sprint continha os scripts de RPA, mas não a interface nem a documentação citadas no relatório. O repositório final reúne o código consolidado, os relatórios das três sprints em PDF, as evidências de execução e a documentação desta sprint, e passa a ser o ponto único de consulta da solução.
 
-**Docker.** A Sprint 1 atendia ao requisito de execução reprodutível com Docker, mas a Sprint 3 não trazia esses arquivos. A versão final usa uma única imagem baseada em `python:3.11-slim` e cinco serviços no Compose: `testes`, `pipeline`, `preparar`, `simulador` e `bot`. As pastas `data/`, `logs/` e `interface-web/` são montadas no computador do usuário, de modo que o banco e a interface gerados dentro do container ficam disponíveis na pasta do projeto.
+### 3.4 Banco e notebook com a execução salva
 
-**Testes automatizados e integração contínua.** Nenhuma sprint anterior tinha testes. A suíte criada cobre validação, normalização, coletor, scraping, enriquecimento, regras, status e o pipeline de ponta a ponta (seção 4.2). Para que os testes não alterem os dados reais nem as evidências versionadas da coleta, os caminhos de saída passaram a aceitar variáveis de ambiente; sem elas, o comportamento é exatamente o das sprints anteriores. O workflow do GitHub Actions executa a suíte e o pipeline a cada push, tanto diretamente no Python 3.11 quanto dentro do container.
+O feedback da Sprint 3 observou que o banco e o notebook foram entregues sem a execução salva, de modo que a evidência do Pilar 2 ficava apenas na captura de tela e no relatório. Na versão final, `docs/evidencias/monitor.db` é a cópia do banco gerado na execução de evidência (3 ativos, 1.044 medições, 42 chaves de contexto, 28 eventos e 6 mudanças de status), acompanhada do CSV de sensores que o alimentou (`docs/evidencias/sensor_raw.csv`) e dos logs dessa mesma execução. O notebook `notebooks/digital_twin_colab.ipynb` está versionado com as saídas de uma execução completa: testes, coleta, contexto técnico, baseline, ciclo de eventos, tabelas do banco, gráficos, log e interface. Assim, o resultado pode ser conferido abrindo os arquivos, sem precisar executar nada. A pasta `data/` continua fora do versionamento, como nas sprints anteriores, para que cada execução parta de um estado limpo.
 
-**Correção das cores dos cards.** Ao conferir a interface para os testes, identificamos que a função que define o nível de cada sensor recebia o conjunto completo de limites em vez dos limites da grandeza. Com isso, o nível calculado era sempre "normal" e todos os valores apareciam em verde, mesmo com a temperatura do MOTOR-001 em 113,8 °C e a vibração do MOTOR-002 em 5,17 mm/s, ambas em nível crítico. A captura publicada na Sprint 3 mostra o defeito (Figura 1). O status do motor, o log e as tendências estavam corretos; o erro ficava restrito à cor dos cards. A Figura 2 mostra os mesmos valores após a correção.
+### 3.5 Execução em container
+
+A Sprint 1 atendia ao requisito de execução reprodutível com Docker, mas a Sprint 3 não trazia esses arquivos. A versão final usa uma única imagem baseada em `python:3.11-slim` e cinco serviços no Compose: `testes`, `pipeline`, `preparar`, `simulador` e `bot`. As pastas `data/`, `logs/` e `interface-web/` são montadas no computador do usuário, de modo que o banco e a interface gerados dentro do container ficam disponíveis na pasta do projeto.
+
+### 3.6 Testes automatizados e integração contínua
+
+Nenhuma sprint anterior tinha testes. A suíte criada cobre validação, normalização, coletor, scraping, enriquecimento, regras, status e o pipeline de ponta a ponta (seção 4.2). Para que os testes não alterem os dados reais nem as evidências versionadas da coleta, os caminhos de saída passaram a aceitar variáveis de ambiente; sem elas, o comportamento é exatamente o das sprints anteriores. O workflow do GitHub Actions executa a suíte e o pipeline a cada push, tanto diretamente no Python 3.11 quanto dentro do container.
+
+### 3.7 Correção das cores dos cards de sensor
+
+Ao conferir a interface para os testes, identificamos que a função que define o nível de cada sensor recebia o conjunto completo de limites em vez dos limites da grandeza. Com isso, o nível calculado era sempre "normal" e todos os valores apareciam em verde, mesmo com a temperatura do MOTOR-001 em 113,8 °C e a vibração do MOTOR-002 em 5,17 mm/s, ambas em nível crítico. A captura publicada na Sprint 3 mostra o defeito (Figura 1). O status do motor, o log e as tendências estavam corretos; o erro ficava restrito à cor dos cards. A Figura 2 mostra os mesmos valores após a correção.
 
 ![Figura 1 - Cards de sensor na Sprint 3: valores críticos exibidos em verde](img/cards_sprint3.png)
 
-*Figura 1 - Interface da Sprint 3: 113,8 °C e 5,17 mm/s aparecem em verde, e a mensagem da regra R1 diz "acima do limite da classe F (155 °C)" para 111,9 °C.*
+Figura 1 - Interface da Sprint 3: 113,8 °C e 5,17 mm/s aparecem em verde, e a mensagem da regra R1 diz "acima do limite da classe F (155 °C)" para 111,9 °C.
+{: .legenda }
 
 ![Figura 2 - Cards de sensor na versão final](img/cards_final.png)
 
-*Figura 2 - Versão final: temperatura e vibração em vermelho (crítico), corrente em amarelo (alerta) e mensagem da regra R1 corrigida.*
+Figura 2 - Versão final: temperatura e vibração em vermelho (crítico), corrente em amarelo (alerta) e mensagem da regra R1 corrigida.
+{: .legenda }
 
-**Correção da mensagem da regra R1.** A regra de temperatura dispara o nível crítico em 72 % do limite da classe de isolamento, ou seja, 111,6 °C para a Classe F. A mensagem anterior informava a temperatura "acima do limite da classe F (155 °C)" e arredondava o limiar para 112 °C, o que confundia o operador: uma leitura de 111,9 °C não está acima de 155 °C e parecia estar abaixo do limiar mostrado. A mensagem passou a dizer qual limiar foi atingido, por exemplo "Temperatura 111.9 °C atingiu o limiar crítico (72 % do limite) da classe F (limite 155 °C; alerta >= 93.0 °C, crítico >= 111.6 °C)". A lógica da regra não mudou.
+### 3.8 Correção da mensagem da regra R1
 
-**Busca por TAG.** A Sprint 2 exigia localizar o equipamento pela TAG, e a interface daquela sprint tinha essa busca. A interface da Sprint 3 foi refeita para exibir o ciclo de eventos e não manteve o recurso, e o código da interface da Sprint 2 não estava versionado. A versão final acrescentou à interface atual um campo de busca que filtra a planta, os cards, o log de eventos e o histórico de status, e permite selecionar um motor clicando nele na planta. O filtro continua aplicado durante a recarga automática a cada 5 s (Figura 3).
+A regra de temperatura dispara o nível crítico em 72 % do limite da classe de isolamento, ou seja, 111,6 °C para a Classe F. A mensagem anterior informava a temperatura "acima do limite da classe F (155 °C)" e arredondava o limiar para 112 °C, o que confundia o operador: uma leitura de 111,9 °C não está acima de 155 °C e parecia estar abaixo do limiar mostrado. A mensagem passou a dizer qual limiar foi atingido, por exemplo "Temperatura 111.9 °C atingiu o limiar crítico (72 % do limite) da classe F (limite 155 °C; alerta >= 93.0 °C, crítico >= 111.6 °C)". A lógica da regra não mudou.
+
+### 3.9 Busca por TAG
+
+A Sprint 2 exigia localizar o equipamento pela TAG, e a interface daquela sprint tinha essa busca. A interface da Sprint 3 foi refeita para exibir o ciclo de eventos e não manteve o recurso, e o código da interface da Sprint 2 não estava versionado. A versão final acrescentou à interface atual um campo de busca que filtra a planta, os cards, o log de eventos e o histórico de status, e permite selecionar um motor clicando nele na planta. O filtro continua aplicado durante a recarga automática a cada 5 s (Figura 3).
 
 ![Figura 3 - Busca por TAG na versão final](img/busca_tag.png)
 
-*Figura 3 - Busca pela TAG MOTOR-002: os demais motores ficam esmaecidos na planta e só o card do motor buscado é exibido.*
+Figura 3 - Busca pela TAG MOTOR-002: os demais motores ficam esmaecidos na planta e só o card do motor buscado é exibido.
+{: .legenda }
 
-**Avaliação do detector.** A Sprint 3 mostrou o comportamento do bot em uma única execução preparada para a demonstração. O script `avaliacao/avaliar_deteccao.py` mede o mesmo bot em operação normal e em cinco variações do cenário de degradação. Os resultados estão na seção 4.4 e trouxeram uma limitação que não aparecia na demonstração, discutida na seção 6.2.
+### 3.10 Avaliação do detector
 
-### 3.3 O que foi mantido sem alteração
+A Sprint 3 mostrou o comportamento do bot em uma única execução preparada para a demonstração. O script `avaliacao/avaliar_deteccao.py` mede o mesmo bot em operação normal e em cinco variações do cenário de degradação. Os resultados estão nas seções 4.4 e 4.5 e trouxeram uma limitação que não aparecia na demonstração, discutida na seção 6.2.
+
+### 3.11 O que foi mantido sem alteração
 
 As regras, os limiares, o modelo, o simulador, o esquema do banco e as faixas de validação da Sprint 1 foram mantidos sem alteração de propósito. Assim, a versão final reproduz exatamente os números da execução de evidência da Sprint 3 (28 eventos, 6 mudanças de status e o mesmo status final dos três motores), e um teste automatizado garante que qualquer alteração futura que mude esse resultado seja percebida.
 
-### 3.4 Atendimento aos feedbacks das sprints anteriores
+### 3.12 Atendimento aos feedbacks das sprints anteriores
 
 | Sprint | Feedback recebido | Como foi tratado na versão final |
 |---|---|---|
@@ -226,9 +239,9 @@ A interface também foi verificada em navegador sem janela pelo script `avaliaca
 
 O pipeline completo executado na versão final, em modo offline, terminou sem erros e repetiu os números da Sprint 3: 5 fontes coletadas, 230 registros, 42 chaves de contexto, 180 leituras processadas, 28 eventos, 6 mudanças de status e o mesmo status final dos três motores. Os logs dessa execução estão em `docs/evidencias/logs/`, e o banco resultante, em `docs/evidencias/monitor.db`. O notebook foi executado do início ao fim e salvo com as saídas, que mostram os mesmos números. O mesmo pipeline pode ser executado pela linha de comando, pelo notebook do Colab ou pelo serviço `pipeline` do Docker Compose, e o workflow do GitHub Actions o executa a cada push, diretamente no Python 3.11 e dentro do container.
 
-### 4.4 Avaliação do detector
+### 4.4 Avaliação do detector em operação normal
 
-**Operação normal.** Foram simuladas 300 rodadas sem degradação e sem falha de sensor, o que corresponde a 900 leituras e a 25 minutos de operação dos três motores. Como não havia nada de errado, toda ocorrência de alerta ou crítico nesse cenário é um falso alarme.
+Foram simuladas 300 rodadas sem degradação e sem falha de sensor, o que corresponde a 900 leituras e a 25 minutos de operação dos três motores. Como não havia nada de errado, toda ocorrência de alerta ou crítico nesse cenário é um falso alarme.
 
 | Medida | Resultado |
 |---|---|
@@ -238,7 +251,9 @@ O pipeline completo executado na versão final, em modo offline, terminou sem er
 | Avisos informativos do IsolationForest (R7) | 13, sem efeito no status |
 | Ocorrências das regras físicas (R1 a R5) | 0 |
 
-**Degradação.** O cenário da Sprint 3 (ventilação obstruída no MOTOR-001, desgaste de rolamento no MOTOR-002 e afundamento de tensão no MOTOR-003) foi repetido com cinco sementes do simulador. A semente 7 é a da demonstração da Sprint 3 e reproduziu os mesmos números.
+### 4.5 Avaliação do detector com degradação
+
+O cenário da Sprint 3 (ventilação obstruída no MOTOR-001, desgaste de rolamento no MOTOR-002 e afundamento de tensão no MOTOR-003) foi repetido com cinco sementes do simulador. A semente 7 é a da demonstração da Sprint 3 e reproduziu os mesmos números.
 
 | Medida | Resultado |
 |---|---|
@@ -250,25 +265,39 @@ O pipeline completo executado na versão final, em modo offline, terminou sem er
 
 Em todas as execuções o modelo avisou antes da regra física, o que confirma a decisão da Sprint 3 de tratar o desvio do modelo como aviso precoce e a regra como confirmação. Os valores mais altos de antecedência devem ser lidos com cautela: como mostra o cenário normal, parte dos avisos do modelo pode ser ruído que coincidiu com o início da degradação.
 
-### 4.5 Benefícios proporcionados
+### 4.6 Benefícios proporcionados
 
 Em relação ao ponto de partida descrito no enunciado da Sprint 1, sem padronização, histórico ou integração, a solução entrega um fluxo em que nenhum dado é digitado: as leituras são coletadas, validadas e gravadas pelo bot, o cadastro vem da placa e os limites de cada motor vêm do contexto técnico coletado automaticamente. Cada alerta registra a referência usada na decisão (limite da classe térmica, zona da ISO 10816, corrente nominal ou baseline), o que permite ao técnico entender por que ele foi gerado. O status muda na tela sem ação do operador, e o modelo antecipou a degradação em relação às regras físicas em todos os cenários avaliados. Por fim, a solução é reproduzível por qualquer pessoa com um comando e verificada automaticamente a cada alteração.
 
 ## 5. Diferenciais da Solução
 
-**Continuidade real entre as sprints.** O mesmo banco, as mesmas tabelas, as mesmas faixas de validação e os mesmos motores atravessam as quatro entregas. Cada sprint acrescentou blocos sem refazer o que existia, e a migração do banco é idempotente: um banco da Sprint 2 é atualizado na primeira execução sem perder histórico.
+### 5.1 Continuidade real entre as sprints
 
-**Limites parametrizados pelo contexto técnico.** Os limites de temperatura e de vibração não estão fixos no código. Eles vêm da classe de isolamento e da potência lidas na placa, cruzadas com as tabelas coletadas na web. Um motor de Classe H ou de 30 kW receberia automaticamente outros limiares, sem alteração de código.
+O mesmo banco, as mesmas tabelas, as mesmas faixas de validação e os mesmos motores atravessam as quatro entregas. Cada sprint acrescentou blocos sem refazer o que existia, e a migração do banco é idempotente: um banco da Sprint 2 é atualizado na primeira execução sem perder histórico.
 
-**Detecção separada da decisão.** O modelo indica que o comportamento mudou e as regras indicam o quanto isso é perigoso. Essa separação permite trocar o modelo sem mexer nas regras e foi medida na avaliação: o modelo antecipou a regra física em todas as execuções.
+### 5.2 Limites parametrizados pelo contexto técnico
 
-**Explicabilidade.** Cada evento guarda a regra, a grandeza, o valor, a referência usada e as ações sugeridas. O z-score e as regras físicas permitem explicar cada alerta em linguagem de manutenção, o que uma rede neural com o histórico disponível não permitiria.
+Os limites de temperatura e de vibração não estão fixos no código. Eles vêm da classe de isolamento e da potência lidas na placa, cruzadas com as tabelas coletadas na web. Um motor de Classe H ou de 30 kW receberia automaticamente outros limiares, sem alteração de código.
 
-**Verificação cruzada dos próprios dados.** O cruzamento com a tabela IE3 mostrou que o rendimento informado na placa fictícia do MOTOR-001 (87,5 %) está abaixo do mínimo IE3 para 3,7 kW e 4 polos (89,5 %), embora o modelo informado seja de linha premium. O sistema identificou automaticamente uma inconsistência nos dados de entrada, que é o tipo de verificação que evita cadastros errados em um cenário real.
+### 5.3 Detecção separada da decisão
 
-**Robustez e rastreabilidade.** Há tratamento de exceções em camadas (por fonte, por ativo, por regra, por leitura e por ciclo), modo offline com snapshots, cadastro idempotente, histerese no status e deduplicação de eventos. As tabelas `log_auditoria`, `scraping_coletas`, `eventos` e `status_historico` permitem reconstruir o que aconteceu e por quê.
+O modelo indica que o comportamento mudou e as regras indicam o quanto isso é perigoso. Essa separação permite trocar o modelo sem mexer nas regras e foi medida na avaliação: o modelo antecipou a regra física em todas as execuções.
 
-**Verificação automática.** Até a Sprint 3, a única evidência de funcionamento era a execução manual registrada no relatório. Na versão final, 75 testes, a avaliação do detector e a verificação da interface no navegador podem ser repetidos por qualquer pessoa, e o GitHub Actions executa os testes a cada alteração.
+### 5.4 Explicabilidade
+
+Cada evento guarda a regra, a grandeza, o valor, a referência usada e as ações sugeridas. O z-score e as regras físicas permitem explicar cada alerta em linguagem de manutenção, o que uma rede neural com o histórico disponível não permitiria.
+
+### 5.5 Verificação cruzada dos próprios dados
+
+O cruzamento com a tabela IE3 mostrou que o rendimento informado na placa fictícia do MOTOR-001 (87,5 %) está abaixo do mínimo IE3 para 3,7 kW e 4 polos (89,5 %), embora o modelo informado seja de linha premium. O sistema identificou automaticamente uma inconsistência nos dados de entrada, que é o tipo de verificação que evita cadastros errados em um cenário real.
+
+### 5.6 Robustez e rastreabilidade
+
+Há tratamento de exceções em camadas (por fonte, por ativo, por regra, por leitura e por ciclo), modo offline com snapshots, cadastro idempotente, histerese no status e deduplicação de eventos. As tabelas `log_auditoria`, `scraping_coletas`, `eventos` e `status_historico` permitem reconstruir o que aconteceu e por quê.
+
+### 5.7 Verificação automática
+
+Até a Sprint 3, a única evidência de funcionamento era a execução manual registrada no relatório. Na versão final, 75 testes, a avaliação do detector e a verificação da interface no navegador podem ser repetidos por qualquer pessoa, e o GitHub Actions executa os testes a cada alteração.
 
 ## 6. Análise de Pendências e Limitações
 
@@ -284,17 +313,13 @@ Em relação ao ponto de partida descrito no enunciado da Sprint 1, sem padroniz
 
 ### 6.2 Limitações identificadas
 
-**Falso alarme da regra R6.** A avaliação em operação normal mostrou que a regra R6 gera um alerta sempre que uma única leitura se afasta três desvios-padrão da média em qualquer das cinco grandezas. Em 900 leituras normais isso aconteceu 7 vezes e provocou 14 mudanças de status em 25 minutos de operação simulada. A histerese limita a duração de cada falso alerta a três leituras, mas não impede que ele ocorra. Em uma planta real, alertas falsos frequentes levam o operador a ignorar os verdadeiros.
+A principal limitação encontrada foi o falso alarme da regra R6. A avaliação em operação normal mostrou que essa regra gera um alerta sempre que uma única leitura se afasta três desvios-padrão da média em qualquer das cinco grandezas. Em 900 leituras normais isso aconteceu 7 vezes e provocou 14 mudanças de status em 25 minutos de operação simulada. A histerese limita a duração de cada falso alerta a três leituras, mas não impede que ele ocorra, e em uma planta real alertas falsos frequentes levam o operador a ignorar os verdadeiros.
 
-**Baseline sintético e curto.** O comportamento normal é aprendido com 24 horas de dados simulados com ruído gaussiano. Ele não representa variações reais de carga, partidas, paradas programadas ou diferenças entre turnos.
+O comportamento normal de cada motor é aprendido com 24 horas de dados simulados com ruído gaussiano. Esse histórico não representa variações reais de carga, partidas, paradas programadas ou diferenças entre turnos. Da mesma forma, os percentuais das regras (60 % e 72 % do limite térmico, 110 % e 125 % da corrente nominal, 5 % e 10 % de desvio de tensão, 3 % e 6 % de queda de rotação) foram definidos pelo grupo com base nas normas consultadas e não foram calibrados com dados de operação ou do fabricante.
 
-**Limiares de projeto.** Os percentuais das regras (60 % e 72 % do limite térmico, 110 % e 125 % da corrente nominal, 5 % e 10 % de desvio de tensão, 3 % e 6 % de queda de rotação) são parâmetros definidos pelo grupo com base nas normas consultadas, não calibrados com dados de operação ou do fabricante.
+O guia de troubleshooting coletado tem apenas quatro itens, associados às grandezas por palavras-chave. As sugestões servem como ponto de partida, mas não cobrem a variedade de falhas de um motor de indução. Também as placas dos três motores foram criadas pelo grupo, e a inconsistência com a tabela IE3 descrita na seção 5.5 é consequência disso.
 
-**Guia de troubleshooting reduzido.** O guia coletado tem quatro itens, associados às grandezas por palavras-chave. As sugestões são úteis como ponto de partida, mas não cobrem a variedade de falhas de um motor de indução.
-
-**Dados de placa fictícios.** As placas dos três motores foram criadas pelo grupo. A inconsistência com a tabela IE3 descrita na seção 5 é consequência disso.
-
-**Interface e banco.** A interface lê um arquivo gerado pelo bot e mostra as últimas 80 leituras de cada motor; não há API nem consulta ao histórico completo, e os gráficos de 24 horas da Sprint 2 não estão na interface final. O SQLite atende ao volume do protótipo, mas é um arquivo único, com escrita concorrente limitada.
+Por fim, a interface lê um arquivo gerado pelo bot e mostra as últimas 80 leituras de cada motor. Não há API nem consulta ao histórico completo, e os gráficos de 24 horas da Sprint 2 não estão na interface final. O SQLite atende ao volume do protótipo, mas é um arquivo único, com escrita concorrente limitada.
 
 ## 7. Melhorias Futuras
 
@@ -353,6 +378,15 @@ sprint4-rpa/
 ```
 
 Como nas sprints anteriores, `data/`, `logs/` e `interface-web/dados.js` são gerados na execução e ficam fora do versionamento. Os snapshots e as saídas do scraping, a pasta `docs/evidencias/` (incluindo a cópia do banco) e o notebook executado são versionados porque são as evidências da coleta e dos resultados.
+
+O repositório completo está disponível em: https://github.com/tivita912/sprint4-rpa
+{: .semrecuo }
+
+Repositórios das sprints anteriores:  
+Sprint 1: https://github.com/tivita912/sprint1-rpa  
+Sprint 2: https://github.com/tivita912/sprint2-rpa-fiap  
+Sprint 3: https://github.com/tivita912/sprint3-rpa
+{: .semrecuo }
 
 ## 9. Considerações Finais
 

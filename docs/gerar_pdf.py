@@ -5,9 +5,9 @@ Converte docs/RELATORIO_SPRINT4.md em HTML e PDF (mesmo processo da Sprint 3).
   2. HTML -> PDF com o Edge ou Chrome em modo headless, se encontrar um deles.
      Se nao tiver navegador, gera so o HTML (da pra imprimir em PDF pelo navegador).
 
-Formatacao no padrao das entregas anteriores e da ABNT: Arial 12, espacamento 1,5,
+Formatacao no padrao das entregas anteriores: Arial 11, espacamento 1,5, recuo de paragrafo,
 texto justificado, margens de 3 cm (superior e esquerda) e 2 cm (inferior e direita),
-titulos em preto e numero da pagina no rodape.
+titulo em azul e secoes em preto, como nos relatorios das Sprints 1 e 2.
 
 Uso:
     python docs/gerar_pdf.py
@@ -24,30 +24,27 @@ HTML = DOCS / "RELATORIO_SPRINT4.html"
 PDF = DOCS / "RELATORIO_SPRINT4.pdf"
 
 CSS = """
-@page { size: A4; margin: 3cm 2cm 2cm 3cm;
-        @bottom-right { content: counter(page); font-family: Arial, Helvetica, sans-serif; font-size: 10pt; } }
+@page { size: A4; margin: 3cm 2cm 2cm 3cm; }
 * { box-sizing: border-box; }
-body { font-family: Arial, Helvetica, sans-serif; font-size: 12pt; line-height: 1.5; color: #000; margin: 0; }
-h1 { font-size: 16pt; text-align: center; margin: 0 0 4px; }
-h1 + p { text-align: center; margin-top: 0; }
-h2 { font-size: 13pt; margin: 22px 0 8px; page-break-after: avoid; }
-h3 { font-size: 12pt; margin: 16px 0 6px; page-break-after: avoid; }
-p { text-align: justify; margin: 0 0 10px; }
-ul { margin: 0 0 10px; }
-table { border-collapse: collapse; width: 99.6%; margin: 8px 0 14px; font-size: 9.5pt; line-height: 1.3;
-        page-break-inside: auto; }
+body { font-family: Arial, Helvetica, sans-serif; font-size: 11pt; line-height: 1.5; color: #000; margin: 0; }
+h1 { font-size: 16pt; color: #3c78d8; text-align: center; margin: 0 0 28px; }
+h2 { font-size: 13pt; margin: 22px 0 6px; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 14px 0 4px; page-break-after: avoid; }
+p { text-align: justify; text-indent: 1.25cm; margin: 0 0 8px; }
+p.integrantes { text-indent: 0; text-align: left; line-height: 1.4; margin-bottom: 26px; }
+p.semrecuo { text-indent: 0; text-align: left; }
+p.legenda { text-indent: 0; text-align: center; font-size: 9.5pt; line-height: 1.3; margin: 2px 0 14px; }
+p:has(> img) { text-indent: 0; text-align: center; margin: 10px 0 0; }
+code { font-family: inherit; font-size: inherit; }
+table { border-collapse: collapse; width: 99.6%; margin: 8px 0 14px; font-size: 9.5pt; line-height: 1.3; }
 tr { page-break-inside: avoid; }
-th, td { border: 1px solid #777; padding: 4px 6px; vertical-align: top; text-align: left; }
-th { background: #e9e9e9; }
-code { font-family: Consolas, "Courier New", monospace; font-size: 9.5pt; }
-td code, th code { font-size: 8.3pt; overflow-wrap: anywhere; word-break: break-word; }
-pre { border: 1px solid #ccc; background: #f7f7f7; padding: 8px; font-size: 7.6pt; line-height: 1.25;
-      white-space: pre; overflow: hidden; page-break-inside: avoid; }
-pre code { font-size: inherit; }
-img { display: block; max-width: 100%; margin: 10px auto 4px; border: 1px solid #ccc; }
-p:has(> img) { text-align: center; margin-bottom: 0; }
-p:has(> em:only-child) { text-align: center; font-size: 10pt; line-height: 1.3; margin-bottom: 14px; }
-a { color: #000; }
+th, td { border: 1px solid #9e9e9e; padding: 3px 6px; vertical-align: top; text-align: left; overflow-wrap: break-word; }
+th { background: #efefef; }
+pre { font-family: "Courier New", Courier, monospace; font-size: 7.6pt; line-height: 1.2; margin: 6px 0 12px;
+      background: none; border: none; padding: 0; white-space: pre; page-break-inside: avoid; }
+pre code { font-family: inherit; }
+img { display: inline-block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
 """
 
 NAVEGADORES = [
@@ -64,7 +61,7 @@ def md_para_html() -> Path:
     except ImportError:
         sys.exit("Instale a dependência: pip install markdown")
     corpo = markdown.markdown(MD.read_text(encoding="utf-8"),
-                              extensions=["tables", "fenced_code", "sane_lists"])
+                              extensions=["tables", "fenced_code", "sane_lists", "attr_list"])
     HTML.write_text(f"<!DOCTYPE html><html lang='pt-BR'><head><meta charset='utf-8'>"
                     f"<title>Relatório Sprint 4 - RPA</title><style>{CSS}</style></head>"
                     f"<body>{corpo}</body></html>", encoding="utf-8")
