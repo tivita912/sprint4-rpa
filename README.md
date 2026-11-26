@@ -48,7 +48,7 @@ python -m rpa.rpa_ocorrencias             # 5) terminal B: bot de ocorrências
 
 ### Opção D - Google Colab
 
-[`notebooks/digital_twin_colab.ipynb`](notebooks/digital_twin_colab.ipynb) clona este repositório, roda os testes e executa os mesmos scripts, mostrando as tabelas do banco e a interface.
+[`notebooks/digital_twin_colab.ipynb`](notebooks/digital_twin_colab.ipynb) clona este repositório, roda os testes e executa os mesmos scripts, mostrando as tabelas do banco e a interface. Ele está salvo com as saídas de uma execução completa, então dá para conferir os resultados sem executar.
 
 ---
 
@@ -72,6 +72,7 @@ O workflow [`.github/workflows/testes.yml`](.github/workflows/testes.yml) roda o
 - Correção: a mensagem da regra R1 dizia "acima do limite da classe F (155 °C)" para 111,9 °C.
 - Busca por TAG (requisito da Sprint 2) de volta na interface, com seleção pelo clique na planta.
 - Avaliação do detector fora do cenário de demonstração (`avaliacao/avaliar_deteccao.py`).
+- Evidência executada versionada (feedback da Sprint 3): cópia do banco em `docs/evidencias/monitor.db` e notebook salvo com as saídas.
 - Caminhos de saída configuráveis por variável de ambiente (`FORZY_DATA_DIR`, `FORZY_LOG_DIR`, `FORZY_SCRAPING_SAIDA`, `FORZY_INTERFACE_DADOS`), com o mesmo padrão de antes.
 
 Regras, limiares, modelo, simulador e banco não mudaram: o pipeline reproduz os números da Sprint 3 (28 eventos, 6 mudanças de status), o que é garantido por teste.

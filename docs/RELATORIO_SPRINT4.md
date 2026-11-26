@@ -17,9 +17,9 @@ Repositórios das sprints anteriores: [Sprint 1](https://github.com/tivita912/sp
 
 Este documento consolida a solução desenvolvida pelo grupo ao longo da disciplina de AI for RPA dentro do desafio Forzy, cujo objetivo é construir uma plataforma de monitoramento e manutenção preditiva de motores elétricos industriais na forma de um Digital Twin. A solução foi construída em três sprints de desenvolvimento. Na Sprint 1 estruturamos o fluxo de dados do ativo, com coleta automatizada, validação por faixas, persistência histórica e logs. Na Sprint 2 contextualizamos o ativo na planta, com o cadastro a partir dos dados da placa, a associação entre ativo, TAG e localização e uma interface de navegação. Na Sprint 3 a plataforma entrou na fase analítica, com um robô de web scraping para dados técnicos externos e uma automação que detecta desvios, registra alertas, atualiza o estado de saúde do motor e sugere ações iniciais de manutenção.
 
-O enunciado desta sprint pede a evolução da solução desde a Sprint 3 até a versão final. A Sprint 3 foi a última entrega com desenvolvimento de funcionalidades, publicada em 30/08/2026. Depois dela o grupo não acrescentou novas automações. O trabalho realizado entre a Sprint 3 e a versão final concentrou-se em consolidar e verificar o que já existia: reunimos as três sprints em um repositório único, voltamos a oferecer execução em containers (que existia na Sprint 1 e não acompanhou a Sprint 3), criamos uma suíte de testes automatizados com integração contínua e medimos o comportamento do detector fora do cenário de demonstração. A verificação revelou dois defeitos da Sprint 3, que foram corrigidos, e a consolidação mostrou que a busca por TAG, exigida na Sprint 2, não estava na interface final, o que também foi corrigido.
+O enunciado desta sprint pede a evolução da solução desde a Sprint 3 até a versão final. A Sprint 3 foi a última entrega com desenvolvimento de funcionalidades, publicada em 30/08/2026. Depois dela o grupo não acrescentou novas automações. O trabalho realizado entre a Sprint 3 e a versão final concentrou-se em consolidar e verificar o que já existia: reunimos as três sprints em um repositório único, voltamos a oferecer execução em containers (que existia na Sprint 1 e não acompanhou a Sprint 3), criamos uma suíte de testes automatizados com integração contínua e medimos o comportamento do detector fora do cenário de demonstração. A verificação revelou dois defeitos da Sprint 3, que foram corrigidos, e a consolidação mostrou que a busca por TAG, exigida na Sprint 2, não estava na interface final, o que também foi corrigido. Também atendemos aos pontos levantados nos feedbacks das sprints anteriores, em especial a entrega do banco e do notebook com a execução salva, apontada na Sprint 3.
 
-O documento apresenta a solução consolidada (seção 2), o comparativo entre a Sprint 3 e a versão final com as evidências de cada mudança (seção 3), os resultados obtidos (seção 4), os diferenciais (seção 5), as pendências e limitações (seção 6) e as melhorias futuras, incluindo uma proposta de evolução adicional (seção 7).
+O documento apresenta a solução consolidada (seção 2), o comparativo entre a Sprint 3 e a versão final com as evidências de cada mudança e o atendimento aos feedbacks (seção 3), os resultados obtidos (seção 4), os diferenciais (seção 5), as pendências e limitações (seção 6) e as melhorias futuras, incluindo uma proposta de evolução adicional (seção 7).
 
 ## 2. Documentação Final da Solução
 
@@ -147,9 +147,12 @@ A forma mais curta é `pip install -r requirements.txt` seguido de `python execu
 | Busca por TAG | Ausente da interface final | Campo de busca e seleção pelo clique na planta | Figura 3 e `docs/evidencias/verificacao_interface.json` |
 | Avaliação do detector | Uma execução de demonstração | Cenário normal com 900 leituras e cenário de degradação com 5 sementes | `docs/evidencias/avaliacao_deteccao.json` |
 | Caminhos de saída | Fixos | Configuráveis por variável de ambiente, padrão inalterado | `rpa/config.py` |
-| Notebook | Clonava o repositório da Sprint 3 | Clona o repositório final e executa os testes | `notebooks/digital_twin_colab.ipynb` |
+| Evidência executada | Banco e notebook entregues sem a execução salva | Cópia do banco da execução de evidência e notebook salvo com as saídas de uma execução completa | `docs/evidencias/monitor.db` e `notebooks/digital_twin_colab.ipynb` |
+| Notebook | Clonava o repositório da Sprint 3 | Clona o repositório final, executa os testes e todas as etapas | `notebooks/digital_twin_colab.ipynb` |
 
-**Repositório único.** O código da Sprint 3 já incorporava os módulos das Sprints 1 e 2 (coletor, validação, normalização da placa e cadastro por TAG), mas as entregas estavam espalhadas em três repositórios. Além disso, como apontado no feedback da Sprint 2, o relatório daquela sprint citava arquivos que não estavam no repositório: ele continha os scripts de RPA, mas não a interface nem a documentação. O repositório final reúne o código consolidado, os relatórios das três sprints em PDF, as evidências de execução e a documentação desta sprint, e passa a ser o ponto único de consulta da solução.
+**Repositório único.** O código da Sprint 3 já incorporava os módulos das Sprints 1 e 2 (coletor, validação, normalização da placa e cadastro por TAG), mas as entregas estavam espalhadas em três repositórios. Além disso, o feedback da Sprint 2 apontou que nem todas as referências da documentação estavam no projeto: o repositório daquela sprint continha os scripts de RPA, mas não a interface nem a documentação citadas no relatório. O repositório final reúne o código consolidado, os relatórios das três sprints em PDF, as evidências de execução e a documentação desta sprint, e passa a ser o ponto único de consulta da solução.
+
+**Banco e notebook com a execução salva.** O feedback da Sprint 3 observou que o banco e o notebook foram entregues sem a execução salva, de modo que a evidência do Pilar 2 ficava apenas na captura de tela e no relatório. Na versão final, `docs/evidencias/monitor.db` é a cópia do banco gerado na execução de evidência (3 ativos, 1.044 medições, 42 chaves de contexto, 28 eventos e 6 mudanças de status), acompanhada do CSV de sensores que o alimentou (`docs/evidencias/sensor_raw.csv`) e dos logs dessa mesma execução. O notebook `notebooks/digital_twin_colab.ipynb` está versionado com as saídas de uma execução completa: testes, coleta, contexto técnico, baseline, ciclo de eventos, tabelas do banco, gráficos, log e interface. Assim, o resultado pode ser conferido abrindo os arquivos, sem precisar executar nada. A pasta `data/` continua fora do versionamento, como nas sprints anteriores, para que cada execução parta de um estado limpo.
 
 **Docker.** A Sprint 1 atendia ao requisito de execução reprodutível com Docker, mas a Sprint 3 não trazia esses arquivos. A versão final usa uma única imagem baseada em `python:3.11-slim` e cinco serviços no Compose: `testes`, `pipeline`, `preparar`, `simulador` e `bot`. As pastas `data/`, `logs/` e `interface-web/` são montadas no computador do usuário, de modo que o banco e a interface gerados dentro do container ficam disponíveis na pasta do projeto.
 
@@ -178,6 +181,14 @@ A forma mais curta é `pip install -r requirements.txt` seguido de `python execu
 ### 3.3 O que foi mantido sem alteração
 
 As regras, os limiares, o modelo, o simulador, o esquema do banco e as faixas de validação da Sprint 1 foram mantidos sem alteração de propósito. Assim, a versão final reproduz exatamente os números da execução de evidência da Sprint 3 (28 eventos, 6 mudanças de status e o mesmo status final dos três motores), e um teste automatizado garante que qualquer alteração futura que mude esse resultado seja percebida.
+
+### 3.4 Atendimento aos feedbacks das sprints anteriores
+
+| Sprint | Feedback recebido | Como foi tratado na versão final |
+|---|---|---|
+| 1 | Bom projeto, documentação sucinta, boa escolha por banco relacional | O SQLite e o modelo relacional foram mantidos até o fim, sem troca de tecnologia; a documentação manteve o formato objetivo, com arquitetura, componentes e modelo de dados (seção 2) |
+| 2 | Nem todas as referências da documentação estavam no projeto | Repositório único; todos os arquivos versionados citados neste documento existem no repositório, inclusive a interface, agora com a busca por TAG |
+| 3 | Banco e notebook entregues sem a execução salva; evidência do Pilar 2 só no print e no relatório | Cópia do banco da execução de evidência em `docs/evidencias/monitor.db`, notebook salvo com as saídas, logs, resultados dos testes e da avaliação em `docs/evidencias/` |
 
 ## 4. Resultados Obtidos
 
@@ -213,7 +224,7 @@ A interface também foi verificada em navegador sem janela pelo script `avaliaca
 
 ### 4.3 Reprodutibilidade
 
-O pipeline completo executado na versão final, em modo offline, terminou sem erros e repetiu os números da Sprint 3: 5 fontes coletadas, 230 registros, 42 chaves de contexto, 180 leituras processadas, 28 eventos, 6 mudanças de status e o mesmo status final dos três motores. Os logs dessa execução estão em `docs/evidencias/logs/`. O mesmo pipeline pode ser executado pela linha de comando, pelo notebook do Colab ou pelo serviço `pipeline` do Docker Compose, e o workflow do GitHub Actions o executa a cada push, diretamente no Python 3.11 e dentro do container.
+O pipeline completo executado na versão final, em modo offline, terminou sem erros e repetiu os números da Sprint 3: 5 fontes coletadas, 230 registros, 42 chaves de contexto, 180 leituras processadas, 28 eventos, 6 mudanças de status e o mesmo status final dos três motores. Os logs dessa execução estão em `docs/evidencias/logs/`, e o banco resultante, em `docs/evidencias/monitor.db`. O notebook foi executado do início ao fim e salvo com as saídas, que mostram os mesmos números. O mesmo pipeline pode ser executado pela linha de comando, pelo notebook do Colab ou pelo serviço `pipeline` do Docker Compose, e o workflow do GitHub Actions o executa a cada push, diretamente no Python 3.11 e dentro do container.
 
 ### 4.4 Avaliação do detector
 
@@ -330,21 +341,21 @@ sprint4-rpa/
 ├── interface-web/index.html      # painel (busca por TAG e cores corrigidas na Sprint 4)
 ├── tests/                        # 75 testes automatizados (Sprint 4)
 ├── avaliacao/                    # avaliar_deteccao.py e verificar_interface.py (Sprint 4)
-├── notebooks/digital_twin_colab.ipynb
+├── notebooks/digital_twin_colab.ipynb   # salvo com a execução completa (Sprint 4)
 ├── docs/
 │   ├── RELATORIO_SPRINT4.md / .pdf   # este documento
 │   ├── gerar_pdf.py
 │   ├── img/                      # capturas da interface (Sprint 3 e versão final)
-│   ├── evidencias/               # testes, logs, avaliação do detector, verificação da interface
+│   ├── evidencias/               # banco da execução, CSV de entrada, logs, testes, avaliação, interface
 │   └── sprints_anteriores/       # relatórios das Sprints 1, 2 e 3 (PDF)
 ├── data/                         # banco, CSV, checkpoint e modelos (gerados na execução)
 └── logs/                         # logs de execução (gerados na execução)
 ```
 
-Como nas sprints anteriores, `data/`, `logs/` e `interface-web/dados.js` são gerados na execução e ficam fora do versionamento. Os snapshots e as saídas do scraping e a pasta `docs/evidencias/` são versionados porque são as evidências da coleta e dos resultados.
+Como nas sprints anteriores, `data/`, `logs/` e `interface-web/dados.js` são gerados na execução e ficam fora do versionamento. Os snapshots e as saídas do scraping, a pasta `docs/evidencias/` (incluindo a cópia do banco) e o notebook executado são versionados porque são as evidências da coleta e dos resultados.
 
 ## 9. Considerações Finais
 
 A solução final cumpre o percurso proposto pela disciplina: os dados do motor são coletados, validados e registrados automaticamente; o ativo é cadastrado a partir da placa e localizado na planta pela TAG; e a plataforma detecta desvios, registra alertas, atualiza o estado de saúde e sugere ações de manutenção cruzando os sensores com o contexto técnico coletado na web. Tudo isso funciona sobre a mesma base construída na Sprint 1, sem que nenhuma etapa tenha precisado ser refeita.
 
-Entre a Sprint 3 e a versão final não acrescentamos novas automações. Concentramos o trabalho em consolidar o que existia e em verificar se funcionava como descrito. Esse esforço resultou em um repositório único, execução em container, 75 testes automatizados com integração contínua e a correção de dois defeitos que estavam na entrega anterior e não tinham sido percebidos. A avaliação do detector confirmou o aviso antecipado em todos os cenários de degradação e também mostrou uma limitação, o falso alarme da regra R6 em operação normal, que só apareceu porque passamos a medir a solução fora do cenário de demonstração. As pendências, as limitações e as melhorias registradas neste documento indicam o caminho para levar o protótipo a um motor real, começando pela calibração com dados de operação e pela redução dos falsos alarmes.
+Entre a Sprint 3 e a versão final não acrescentamos novas automações. Concentramos o trabalho em consolidar o que existia e em verificar se funcionava como descrito. Esse esforço resultou em um repositório único, execução em container, 75 testes automatizados com integração contínua, evidências executadas versionadas (banco e notebook), como pedido no feedback da Sprint 3, e a correção de dois defeitos que estavam na entrega anterior e não tinham sido percebidos. A avaliação do detector confirmou o aviso antecipado em todos os cenários de degradação e também mostrou uma limitação, o falso alarme da regra R6 em operação normal, que só apareceu porque passamos a medir a solução fora do cenário de demonstração. As pendências, as limitações e as melhorias registradas neste documento indicam o caminho para levar o protótipo a um motor real, começando pela calibração com dados de operação e pela redução dos falsos alarmes.
